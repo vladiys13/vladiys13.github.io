@@ -218,36 +218,72 @@ if (resultFrog) {
 }
 
 const finale = $('#finale');
-const trailLayer = $('.finale-trail');
-if (finale && trailLayer && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  const trailShots = [
-    'assets/draft0.webp', 'assets/still4.webp', 'assets/draft2.webp',
-    'assets/still5.webp', 'assets/still20.webp', 'assets/still22.webp',
-    'assets/ig1.webp', 'assets/ig5.webp', 'assets/01.webp', 'assets/03.webp'
+const finCard = $('.fin-card');
+const finImg = finCard?.querySelector('img');
+if (finale && finCard && finImg) {
+  const finShots = [
+    'assets/01.webp', 'assets/sirin.webp', 'assets/draft0.webp',
+    'assets/hero/arches.webp', 'assets/ig4.webp', 'assets/still4.webp'
   ];
-  let lastX = -999, lastY = -999, shotIdx = 0;
-  finale.addEventListener('pointermove', e => {
-    if (motion.matches || e.pointerType !== 'mouse') return;
-    const rect = finale.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    if (Math.hypot(x - lastX, y - lastY) < 92) return;
-    lastX = x; lastY = y;
-    const img = document.createElement('img');
-    img.className = 'finale-photo';
-    img.src = trailShots[shotIdx++ % trailShots.length];
-    img.alt = '';
-    img.style.left = x + 'px';
-    img.style.top = y + 'px';
-    img.style.setProperty('--r', ((Math.random() * 16) - 8).toFixed(1) + 'deg');
-    trailLayer.append(img);
-    requestAnimationFrame(() => img.classList.add('show'));
-    setTimeout(() => {
-      img.classList.remove('show');
-      img.classList.add('fade');
-      setTimeout(() => img.remove(), 440);
-    }, 820);
+  let shotIdx = 0;
+  const nextShot = () => {
+    shotIdx = (shotIdx + 1) % finShots.length;
+    finImg.src = finShots[shotIdx];
+  };
+  finCard.addEventListener('click', () => {
+    nextShot();
+    if (!matchMedia('(min-width:721px)').matches) {
+      finCard.style.setProperty('--fr', (shotIdx % 2 ? '2.5deg' : '-2.5deg'));
+    }
   });
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    let fx = 0, fy = 0, tx = 0, ty = 0, tr = 3.5, cr = 3.5, raf = 0;
+    let lastSwapX = -999, lastSwapY = -999, baseRect = null;
+    const step = () => {
+      fx += (tx - fx) * 0.14;
+      fy += (ty - fy) * 0.14;
+      cr += (tr - cr) * 0.14;
+      finCard.style.setProperty('--fx', fx.toFixed(1) + 'px');
+      finCard.style.setProperty('--fy', fy.toFixed(1) + 'px');
+      finCard.style.setProperty('--fr', cr.toFixed(2) + 'deg');
+      if (Math.hypot(tx - fx, ty - fy) > 0.35 || Math.abs(tr - cr) > 0.05) {
+        raf = requestAnimationFrame(step);
+      } else {
+        raf = 0;
+      }
+    };
+    finale.addEventListener('pointerenter', () => {
+      finShots.forEach(s => { const im = new Image(); im.src = s; });
+      const r = finCard.getBoundingClientRect();
+      baseRect = { cx: r.left + r.width / 2 - fx, cy: r.top + r.height / 2 - fy };
+    });
+    finale.addEventListener('pointermove', e => {
+      if (motion.matches || e.pointerType !== 'mouse' || !matchMedia('(min-width:721px)').matches) return;
+      if (e.target.closest('.fin-bottom')) {
+        tx = 0; ty = 0; tr = 3.5;
+      } else {
+        if (!baseRect) {
+          const r = finCard.getBoundingClientRect();
+          baseRect = { cx: r.left + r.width / 2 - fx, cy: r.top + r.height / 2 - fy };
+        }
+        const dx = (e.clientX - baseRect.cx) * 0.65;
+        const dy = (e.clientY - baseRect.cy) * 0.55;
+        tr = Math.max(-9, Math.min(9, (dx - fx) * 0.05 + 2));
+        tx = dx;
+        ty = dy;
+        if (Math.hypot(e.clientX - lastSwapX, e.clientY - lastSwapY) > 180) {
+          if (lastSwapX > -900) nextShot();
+          lastSwapX = e.clientX;
+          lastSwapY = e.clientY;
+        }
+      }
+      if (!raf) raf = requestAnimationFrame(step);
+    });
+    finale.addEventListener('pointerleave', () => {
+      tx = 0; ty = 0; tr = 3.5; baseRect = null; lastSwapX = -999;
+      if (!raf && !motion.matches) raf = requestAnimationFrame(step);
+    });
+  }
 }
 show(0);
 onScroll();
