@@ -1,0 +1,72 @@
+:root{--pad:4.4vw}
+*{box-sizing:border-box}
+body.services{
+  margin:0;
+  background:#fff;
+  color:#151412;
+  font:16px/1.2 "Helvetica Neue",Arial,sans-serif;
+  overflow-x:hidden;
+}
+#services-page a,#services-page button{
+  font:inherit;color:inherit;text-decoration:none;background:none;border:none;padding:0;cursor:pointer;
+}
+
+@media(prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  ::view-transition-old(root){animation:svc-page-out .18s ease-in both}
+  ::view-transition-new(root){animation:svc-page-in .48s cubic-bezier(.2,.7,.2,1) both}
+}
+@keyframes svc-page-out{to{opacity:.82;transform:scale(.992)}}
+@keyframes svc-page-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+#services-page{
+  padding:calc(clamp(60px,5.2vw,78px) + 5vh) var(--pad,4.4vw) clamp(48px,7vh,84px);
+}
+
+/* Body layout */
+.svc-layout{display:grid;grid-template-columns:44% 51%;justify-content:space-between;align-items:start}
+#services-page h1{margin:0;font:900 clamp(76px,8.2vw,170px)/.84 InterBlack,Arial,sans-serif;letter-spacing:-.055em;word-spacing:.05em}
+#services-page .svc-lead{font-size:clamp(17px,1.55vw,28px);line-height:1.12;letter-spacing:-.04em;max-width:31ch;margin:28px 0 clamp(32px,6vh,88px)}
+.svc-list{border-top:1px solid #000}
+.svc-item{border-bottom:1px solid #000}
+#services-page .svc-trigger{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:clamp(18px,1.8vw,24px) 0;text-align:left;text-transform:uppercase;color:#000}
+#services-page .svc-trigger span{font:400 clamp(14px,1.15vw,20px)/1.2 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;color:#000}
+.svc-plus{flex:none;width:20px;height:20px;background:linear-gradient(#000 0 0) center/100% 1.5px no-repeat,linear-gradient(#000 0 0) center/1.5px 100% no-repeat;transition:transform .67s cubic-bezier(.87,0,.13,1)}
+.svc-item.is-open .svc-plus{transform:rotate(45deg)}
+.svc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .67s cubic-bezier(.87,0,.13,1)}
+.svc-item.is-open .svc-panel{grid-template-rows:1fr}
+.svc-panel-in{overflow:hidden;min-height:0}
+.svc-body{padding:0 0 24px}
+.svc-body p{margin:0 0 10px;font:400 clamp(15px,1.1vw,18px)/1.42 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.015em;color:rgba(0,0,0,.82)}
+.svc-body p:last-child{margin-bottom:0}
+#services-page .svc-body a{display:inline-flex;align-items:center;margin-top:6px;font:600 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#000;padding:8px 14px;border-radius:99px;border:1px solid #000;transition:background .2s,color .2s}
+#services-page .svc-body a:hover{background:#000;color:#fff}
+#services-page .svc-folder{color:#b33224}
+.svc-actions{margin-top:32px;gap:22px;display:flex;align-items:center;flex-wrap:wrap}
+#services-page .svc-actions a{display:inline-flex;align-items:center;min-height:46px;background:#151412;color:#fff;border-radius:99px;padding:12px 24px;font:700 clamp(13px,1.05vw,16px)/1.2 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em;text-transform:uppercase;transition:background .18s}
+#services-page .svc-actions a:is(:hover,:focus-visible){background:#b33224}
+
+/* Right visual collage */
+.svc-art{position:sticky;top:calc(clamp(60px,5.2vw,78px) + 4vh);height:min(78vh,62vw)}
+#services-page .svc-photo{position:absolute;inset:0 8% 0 auto;width:76%;height:100%;object-fit:cover;object-position:88% center;border-radius:12px}
+#services-page .svc-window{position:absolute;display:block;left:0;top:8%;width:41%;background:#fff;border-radius:9px;overflow:hidden;box-shadow:0 4px 24px #0002;transition:transform .25s}
+#services-page .svc-window span{display:block;color:#444;font:10px/24px Arial;text-align:center;background:radial-gradient(circle at 10px 12px,#ff6256 3px,transparent 4px),radial-gradient(circle at 20px 12px,#ffc33e 3px,transparent 4px),radial-gradient(circle at 30px 12px,#41cc61 3px,transparent 4px),#eee}
+.svc-window img{width:100%;height:auto;display:block}
+#services-page .svc-folder{position:absolute;bottom:7%;right:0;font-size:15px;font-weight:700;letter-spacing:-.03em;text-align:center;background:#fff;border-radius:10px;padding:12px;box-shadow:0 3px 20px #0001;transition:transform .25s}
+.svc-folder i{display:block;width:clamp(78px,8vw,148px);aspect-ratio:1.32;margin:0 auto 6px;border-radius:6px;clip-path:polygon(0 0,40% 0,50% 11%,100% 11%,100% 100%,0 100%);background:linear-gradient(#68c5fc 17%,#e5f8ff 18%,#abebff 22%,#53bbff)}
+#services-page .svc-art a:hover{transform:translateY(-5px) rotate(-2deg)}
+
+@media(max-width:720px){
+  #services-page{padding:72px var(--pad,4.4vw) 48px}
+  .svc-layout{display:flex;flex-direction:column;gap:34px}
+  .svc-copy,.svc-art{width:100%}
+  #services-page h1{font-size:17vw}
+  #services-page .svc-lead{margin:20px 0 30px}
+  .svc-art{position:relative;top:0;height:100vw}
+  #services-page .svc-window span{text-align:right;padding-right:8px}
+  .svc-actions{gap:14px}
+}
+@media(max-width:540px){
+  #services-page{padding:68px 3vw 36px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

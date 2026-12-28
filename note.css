@@ -1,0 +1,87 @@
+#manifest{background:white;color:#101010;padding:clamp(98px,9vw,180px) var(--pad) 0}
+#manifest article{position:relative;max-width:1450px;margin:auto;padding-bottom:min(21vw,340px);z-index:1;pointer-events:none}
+#manifest p{max-width:18em;font:700 clamp(32px,5.25vw,86px)/1.01 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.066em;text-wrap:pretty;margin-bottom:.62em}
+.initial{display:inline-block;position:relative;font:700 1.21em/.95 Georgia,serif;color:#1c1a18;padding-left:.13em;letter-spacing:0}
+.initial svg{position:absolute;left:-.07em;top:-.06em;width:1em;height:1.13em;stroke:currentColor;stroke-width:2.4;overflow:visible}
+#manifest .sign{display:block}
+.sign .initial{font-size:1.85em;color:inherit;vertical-align:-.08em;margin-right:-.04em}
+.finish{letter-spacing:inherit}
+.mark{position:relative;display:inline-block}
+.mark svg{position:absolute;inset:-12% -7%;width:114%;height:135%;stroke:#b33224;stroke-width:3;stroke-linecap:round;transform:rotate(-2deg);pointer-events:none}
+.finish svg{top:90%;height:20%;transform:rotate(-2deg);stroke-width:4}
+.sign{display:flex;align-items:center;gap:.45em;color:#1c1a18;font:italic 600 clamp(22px,2.4vw,39px) Georgia;letter-spacing:-.05em;transform:rotate(-4deg);width:fit-content}
+
+#manifest article>*{pointer-events:auto}
+.scrap{position:absolute;right:6%;bottom:4vw;width:21%;padding:.55vw;background:#fff;color:#1c1a18;box-shadow:0 3px 14px #0002;transform:rotate(6deg);font:italic clamp(15px,1.52vw,25px)/1.65 Georgia;isolation:isolate}
+.scrap img{width:100%;display:block}
+.scrap img:first-child{position:absolute;top:-6%;right:14%;transform:rotate(-14deg);z-index:-1;box-shadow:0 2px 6px #0002;transition:transform .4s}
+.scrap:before{content:"";position:absolute;left:29%;top:-5%;width:39%;height:11%;background:#dfd3b3ab;transform:rotate(-11deg)}
+.scrap:is(:hover,:focus-visible) img:first-child{transform:translateX(-35%) rotate(-18deg)}
+#peek{position:fixed;pointer-events:none;width:min(46vw,300px);height:min(25vh,195px);object-fit:cover;z-index:10001;transform:rotate(4deg);box-shadow:0 3px 15px #0003}
+[data-shot]:is(:hover,:focus-visible){color:#b33224}
+#drafts{inset:0;margin:auto;width:min(92vw,1000px);height:fit-content;padding:16px 22px}
+#drafts .row{margin:0;font-size:18px}
+#drafts img{display:block;width:100%;height:min(68svh,64vw);object-fit:contain;margin:8px auto}
+@media(max-width:850px){
+ #manifest article{padding-bottom:40vw}
+ .scrap{width:38%;bottom:7vw;right:4%;padding:4px}
+ .sign{font-size:19px}
+ #manifest p{font-size:clamp(27px,7vw,50px)}
+}
+@media(max-width:540px){
+ #manifest article{padding-bottom:63vw}
+ .scrap{width:54%;bottom:8vw}
+}
+#diary{background:#fff;color:#161616;display:flow-root;padding:0 4vw 8vw;text-align:center}
+.window{width:min(100%,560px);margin:auto;border-radius:12px;border:1px solid #0002;overflow:hidden;padding-bottom:19px;box-shadow:0 12px 42px #2419091a,0 2px 6px #0001}
+.window.large{width:min(100%,840px)}
+.bar{background:linear-gradient(#fafafa,#eaeaea);border-bottom:1px solid #0002;display:flex;align-items:center;justify-content:space-between;font:bold 13px Arial;padding:0 14px;letter-spacing:-.03em}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ff6058;box-shadow:17px 0 #ffbd2e,34px 0 #29c840;margin-right:34px}
+.bar button{width:44px;height:40px;font:24px Arial}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:7% 8% 18px}
+.feed a{overflow:hidden}
+.feed img{width:100%;aspect-ratio:1;display:block;transition:opacity .25s}
+.feed a:hover img{opacity:.72}
+.profile{display:inline-block;border:1px solid;border-radius:25px;padding:5px 12px;font:700 12px Arial;letter-spacing:-.04em;text-transform:uppercase}
+.profile:hover{background:#111;color:white}
+@media(max-width:610px){.window.large .feed{margin-inline:0}}
+@media(prefers-reduced-motion:no-preference){.window{transition:width .5s ease}.feed{transition:margin .4s}}
+.tale{width:min(100%,740px);margin:auto;position:relative;container-type:inline-size;display:grid;grid-template-columns:12% 76% 12%}
+/* Keep the wings and tail tips at native proportions. Only the side feathers stretch. */
+.tale:before,.tale:after{content:"";grid-column:1/-1}
+.tale:before{height:51.4cqw}
+.tale:after{height:21.5cqw}
+.tale .plumes{
+ position:absolute;inset:51.4cqw 0 21.5cqw;pointer-events:none;
+ --bird:url("firebird/sketch.webp");
+ background:var(--bird) center 70.5%/100% 194.55% no-repeat;
+}
+.plumes:before,.plumes:after{content:"";position:absolute;left:0;width:100%;background:var(--bird) center top/100% auto no-repeat}
+.plumes:before{bottom:calc(100% - 1px);height:calc(51.4cqw + 1px)}
+.plumes:after{top:calc(100% - 1px);height:calc(21.5cqw + 1px);background-position:center bottom}
+#diary .tale{margin-top:calc(-1 * min(21vw,340px) - 25px)}
+@media(max-width:850px){
+ #diary .tale{margin-top:-33vw}
+ .scrap{width:29%;bottom:16vw}
+}
+@media(max-width:540px){
+ #diary .tale{margin-top:-48vw}
+ .scrap{width:31%;bottom:36vw;right:3.5%}
+}
+.ink-replay{position:absolute;top:0;left:0;width:100%;height:51.4cqw;pointer-events:auto;cursor:pointer}
+.tale .window{position:relative;grid-column:2;width:100%;background:white;border-radius:4px;box-shadow:none}
+.tale:has(.large){width:min(100%,1050px)}
+@media(prefers-reduced-motion:no-preference){.tale{transition:width .5s ease}}
+@media(max-width:720px){
+ #diary{padding-inline:1vw}
+ .tale .bar{font-size:11px;padding:0 6px}
+ .tale .feed{margin:5% 4% 12px;gap:2px}
+ .tale .window.large .feed{margin-inline:0}
+ .tale .window{padding-bottom:10px}
+ .tale .bar button{height:34px}
+}
+@container(max-width:375px){.tale .bar{font-size:10px}.tale .bar i{margin-right:24px;width:8px;height:8px;box-shadow:12px 0 #ffbd2e,24px 0 #29c840}}
+.bird-loop{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tale img.bird-loop{opacity:0}
+.tale:has(canvas.bird-loop) .plumes{visibility:hidden}
+#manifest p [data-shot]:is(:focus-visible,:hover){opacity:1!important}

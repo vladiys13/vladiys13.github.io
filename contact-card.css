@@ -1,0 +1,243 @@
+header button.brief{appearance:none;cursor:pointer}
+
+#contact-card{
+  position:fixed;
+  inset:0 0 auto auto;
+  margin:0;
+  border:0;
+  padding:0;
+  width:min(478px,100vw);
+  max-width:none;
+  height:fit-content;
+  max-height:100dvh;
+  overflow-x:hidden;
+  overflow-y:auto;
+  scrollbar-width:none;
+  overscroll-behavior:contain;
+  background:#fff;
+  color:#000;
+  text-align:center;
+  border-bottom-left-radius:8px;
+  box-shadow:none;
+  will-change:transform,opacity;
+}
+#contact-card::-webkit-scrollbar{display:none}
+
+#contact-card::backdrop{
+  background:rgba(0,0,0,.8);
+  backdrop-filter:blur(3px);
+  -webkit-backdrop-filter:blur(3px);
+}
+
+#contact-card[open]{
+  display:flex;
+  flex-direction:column;
+  animation:cc-in .5s cubic-bezier(.45,0,.55,1) both;
+}
+#contact-card[open]::backdrop{
+  animation:cc-fade-in .5s cubic-bezier(.45,0,.55,1) both;
+}
+#contact-card.leaving{
+  animation:cc-out .5s cubic-bezier(.45,0,.55,1) both;
+  pointer-events:none;
+}
+#contact-card.leaving::backdrop{
+  animation:cc-fade-out .5s cubic-bezier(.45,0,.55,1) both;
+}
+
+@keyframes cc-in{
+  from{transform:translate3d(0,-100%,0)}
+  to{transform:translate3d(0,0,0)}
+}
+@keyframes cc-out{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(0,-100%,0)}
+}
+@keyframes cc-mobile-in{
+  from{opacity:0;transform:translate(-50%,-50%) scale(.95)}
+  to{opacity:1;transform:translate(-50%,-50%) scale(1)}
+}
+@keyframes cc-mobile-out{
+  from{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  to{opacity:0;transform:translate(-50%,-50%) scale(.95)}
+}
+@keyframes cc-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes cc-fade-out{from{opacity:1}to{opacity:0}}
+
+/* Top-right Close pill locked to exact same pixel position as header .brief */
+.cc-head{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  height:var(--header-h,52px);
+  padding:env(safe-area-inset-top) var(--pad,4.4vw) 0;
+  flex:none;
+}
+
+.cc-close-zone{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 14px;
+  margin:-10px -14px;
+}
+
+#contact-card .cc-close{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  appearance:none;
+  cursor:pointer;
+  border-radius:99px;
+  background:#151412;
+  color:#fff;
+  border:1px solid #151412;
+  font:700 clamp(10.5px,.78vw,12.5px)/1 "Helvetica Neue",Arial,sans-serif;
+  letter-spacing:.01em;
+  text-transform:uppercase;
+  padding:.48em .92em .46em;
+  min-width:var(--brief-w,auto);
+  white-space:nowrap;
+  will-change:transform;
+  transition:background-color .22s ease,color .22s ease,border-color .22s ease,transform .42s cubic-bezier(.22,1,.36,1);
+}
+#contact-card .cc-close.is-magnet{
+  transition:background-color .22s ease,color .22s ease,border-color .22s ease,transform .08s linear;
+}
+#contact-card .cc-close:hover,
+#contact-card .cc-close:focus-visible{
+  background:#fff;
+  color:#151412;
+  outline:none;
+}
+
+.cc-links{
+  flex:none;
+  padding:10px 24px 10px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px;
+  width:fit-content;
+  margin:0 auto;
+}
+
+#contact-card .cc-links a{
+  display:inline-block;
+  width:fit-content;
+  font:400 clamp(21px,2.25vw,28px)/1.04 "Helvetica Neue",Helvetica,Arial,sans-serif;
+  letter-spacing:-.06em;
+  text-decoration:none;
+  color:#000;
+  padding:1px 0 3px;
+  background:linear-gradient(currentColor,currentColor) 0 100%/0% 1px no-repeat;
+  transition:color .24s ease,background-size .28s cubic-bezier(.22,.7,.25,1);
+}
+@media(hover:hover){
+  #contact-card .cc-links:hover a{color:rgba(0,0,0,.24)}
+  #contact-card .cc-links a:hover,
+  #contact-card .cc-links a:focus-visible{color:#143aff;background-size:100% 1px}
+}
+#contact-card .cc-links a[data-copied="1"]{color:#143aff;background-size:100% 1px}
+
+/* Cursor follower pill on link hover (KARO blue outline pill + Emilie interaction) */
+.cc-cursor{
+  position:absolute;
+  top:0;
+  left:0;
+  z-index:20;
+  pointer-events:none;
+  padding:5px 12px;
+  border-radius:99px;
+  background:#fff;
+  color:#143aff;
+  border:1.5px solid #143aff;
+  font:500 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  opacity:0;
+  box-shadow:0 2px 10px rgba(20,58,255,.12);
+  transform:translate3d(-999px,-999px,0);
+  transition:opacity .2s ease,background-color .18s ease,color .18s ease;
+  will-change:transform,opacity;
+}
+.cc-cursor.is-visible{opacity:1}
+.cc-cursor.is-copied{background:#143aff;color:#fff}
+
+#contact-card figure{
+  position:relative;
+  order:1;
+  align-self:center;
+  margin:6px 0 -2px;
+  width:min(100%,clamp(240px,52dvh,420px));
+  aspect-ratio:6/5;
+  flex:none;
+  pointer-events:none;
+}
+#contact-card figure>*{
+  display:block;
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+#contact-card figure img{
+  object-position:center bottom;
+}
+#contact-card figure svg{
+  color:#143aff;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:1.15;
+}
+#contact-card .orbit{
+  offset-anchor:center;
+  transform-box:fill-box;
+  offset-rotate:0deg;
+  offset-distance:80%;
+}
+@media(prefers-reduced-motion:no-preference){
+  #contact-card[open] .orbit{animation:sirin-orbit 5.5s linear infinite}
+}
+@keyframes sirin-orbit{from{offset-distance:0%}to{offset-distance:100%}}
+
+@media(max-width:768px) and (orientation:portrait){
+  #contact-card{
+    inset:auto;
+    left:50%;
+    top:50%;
+    width:calc(100vw - 20px);
+    max-width:440px;
+    border-radius:8px;
+    transform:translate(-50%,-50%);
+  }
+  #contact-card[open]{
+    animation:cc-mobile-in .5s cubic-bezier(.45,0,.55,1) both;
+  }
+  #contact-card.leaving{
+    animation:cc-mobile-out .5s cubic-bezier(.45,0,.55,1) both;
+  }
+}
+@media(max-width:720px){
+  .cc-head{height:var(--header-h,46px);padding:env(safe-area-inset-top) var(--pad,3vw) 0}
+  #contact-card .cc-close{font-size:10.5px;padding:6px 9px}
+}
+@media(max-height:740px){
+  #contact-card figure{width:min(100%,clamp(195px,42dvh,340px))}
+}
+@media(max-height:500px){
+  #contact-card .cc-links a{font-size:18px}
+  .cc-links{padding-bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  #contact-card[open],
+  #contact-card[open]::backdrop,
+  #contact-card.leaving,
+  #contact-card.leaving::backdrop,
+  #contact-card[open] figure,
+  #contact-card .orbit{animation:none!important}
+}
+
+#contact-card .cc-prompt{margin:8px auto 14px;max-width:35ch;padding:0 20px;font:400 clamp(13.5px,1.05vw,15.5px)/1.26 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.035em;text-wrap:pretty;color:rgba(21,20,18,.74)}

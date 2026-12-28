@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vladiys13.github.io/sitemap.xml

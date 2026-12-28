@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+ <defs>
+  <pattern id="mesh" patternUnits="userSpaceOnUse" width="16" height="16">
+   <path d="M0 0Q7 1 8 8Q9 15 16 16M16 0Q9 1 8 8Q7 15 0 16" stroke="#fff" fill="none" stroke-width="1.25"/>
+  </pattern>
+  <g id="leaf" stroke="white" fill="none">
+   <path d="M0-12C-22-38-11-55 0-68C11-55 22-38 0-12Z" stroke-width="4" stroke-dasharray="2 1"/>
+   <path d="M0-16V-62M-8-44L0-35 8-44M-6-53L0-45 6-53" stroke-width="2"/>
+   <circle cx="0" cy="-74" r="3" stroke-width="3"/>
+  </g>
+  <g id="pair"><use href="#leaf"/><use href="#leaf" transform="rotate(45) scale(.8)"/></g>
+ </defs>
+ <rect width="160" height="160" fill="url(#mesh)"/>
+ <g transform="translate(80 80)">
+  <use href="#pair"/><use href="#pair" transform="rotate(90)"/><use href="#pair" transform="rotate(180)"/><use href="#pair" transform="rotate(270)"/>
+  <circle r="10" stroke="white" fill="none" stroke-width="6" stroke-dasharray="2 1"/>
+ </g>
+ <path d="M0 41L41 0M119 0L160 41M160 119L119 160M41 160L0 119" stroke="white" stroke-width="5" stroke-dasharray="2 2"/>
+</svg>
