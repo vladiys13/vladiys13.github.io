@@ -89,18 +89,22 @@ function show(index) {
   paintProgress();
 }
 
-shots.forEach((_, i) => {
-  const name = two(i + 1) + ' · ' + titles[i];
-  const btn = document.createElement('button');
-  btn.type = 'button';
-  btn.dataset.i = i;
-  btn.setAttribute('aria-label', name);
-  btn.innerHTML = '<i class="bar-num">' + two(i + 1) + '</i><span class="bar-meta"><b>' + titles[i] + '</b><em>' + subtitles[i] + '</em></span>';
-  btn.onclick = () => show(i);
-  $('.bars').append(btn);
-});
+const barsEl = $('.bars');
+if (barsEl) {
+  shots.forEach((_, i) => {
+    const name = two(i + 1) + ' · ' + titles[i];
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.dataset.i = i;
+    btn.setAttribute('aria-label', name);
+    btn.innerHTML = '<i class="bar-num">' + two(i + 1) + '</i><span class="bar-meta"><b>' + titles[i] + '</b><em>' + subtitles[i] + '</em></span>';
+    btn.onclick = () => show(i);
+    barsEl.append(btn);
+  });
+}
 
-$('#play').onclick = togglePlay;
+const playControl = $('#play');
+if (playControl) playControl.onclick = togglePlay;
 document.addEventListener('visibilitychange', playback);
 motion.addEventListener('change', () => { if (motion.matches) paused = true; onScroll(); });
 
@@ -169,7 +173,8 @@ function onScroll() {
   const p = settings.scrollFx && !motion.matches ? progress : 0;
   renderEffect(p);
   css('life', Math.max(0, 1 - progress * 1.45));
-  $('.transport').inert = progress > .64;
+  const transport = $('.transport');
+  if (transport) transport.inert = progress > .64;
   if (header) header.classList.toggle('on-light', y > h * .85);
   playback();
 }

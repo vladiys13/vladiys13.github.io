@@ -25,7 +25,7 @@ svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.6;fill:none}
 .film:after{content:"";position:absolute;inset:0;background:#1c1a18;mix-blend-mode:screen;opacity:var(--p)}
 .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:url(assets/grain.webp) repeat;opacity:var(--noise);z-index:-2}
 
-.title{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);width:44vw;opacity:var(--life);pointer-events:none}
+.title{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);width:39vw;opacity:var(--life);pointer-events:none}
 h1{width:100%;position:relative;aspect-ratio:860/310}
 h1 img{position:absolute;width:calc(108% * var(--zoom));left:-4%;bottom:0;filter:drop-shadow(0 1px 5px #08183224)}
 h1 .hybrid{left:-2.6%;width:calc(105% * var(--zoom))}
@@ -51,8 +51,6 @@ h1 .wings{left:-6.2%;width:calc(110% * var(--zoom));clip-path:url(#wing);bottom:
  .transport{--arrival:1s}
 }
 .title p{width:max-content;max-width:90vw;font-size:clamp(18px,2.18vw,5.25vh);font-weight:800;line-height:.92;letter-spacing:-.045em;margin-top:.98vw;text-shadow:0 1px 6px #04122f4d}
-[data-frame="2"] .title,[data-frame="3"] .title{width:39vw}
-[data-frame="1"] .title{width:40vw;top:max(30%,calc(68px + 10vw))}
 
 .round{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1.3px solid;border-radius:50%;transition:background .2s,color .2s,border-color .2s}
 .transport{display:flex;flex-direction:column;align-items:center;gap:14px;position:absolute;left:var(--pad);right:var(--pad);bottom:max(2.6vh,env(safe-area-inset-bottom));opacity:var(--life);text-shadow:0 1px 4px #0006}
@@ -152,8 +150,6 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
  
  .hero .title,.hero[data-frame] .title{width:min(78vw,39svh);top:13.5%;transform:none}
  .title p{font-size:clamp(16px,4.45vw,24px);margin-top:1.4vw}
- .hero[data-frame="2"] .title{top:16%}
- .hero[data-frame="1"] .title{top:auto;bottom:20%}
 
  .hero[data-frame] .grade{background:linear-gradient(180deg,#0015338a,transparent 45%,transparent 76%,#03102697),rgb(4 20 39 / var(--shade))}
  .transport{bottom:max(4svh,env(safe-area-inset-bottom))}
