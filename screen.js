@@ -244,9 +244,9 @@ if (finale && finCard && finImg) {
       baseRect = { cx: r.left + r.width / 2 - fx, cy: r.top + r.height / 2 - fy };
     };
     const step = () => {
-      fx += (tx - fx) * 0.34;
-      fy += (ty - fy) * 0.34;
-      cr += (tr - cr) * 0.28;
+      fx += (tx - fx) * 0.2;
+      fy += (ty - fy) * 0.2;
+      cr += (tr - cr) * 0.16;
       finCard.style.setProperty('--fx', fx.toFixed(1) + 'px');
       finCard.style.setProperty('--fy', fy.toFixed(1) + 'px');
       finCard.style.setProperty('--fr', cr.toFixed(2) + 'deg');
@@ -270,14 +270,16 @@ if (finale && finCard && finImg) {
         const fRect = finale.getBoundingClientRect();
         const halfW = finCard.offsetWidth / 2;
         const halfH = finCard.offsetHeight / 2;
-        const clampedX = Math.max(fRect.left + halfW + 12, Math.min(fRect.right - halfW - 12, e.clientX));
-        const clampedY = Math.max(fRect.top + halfH + 12, Math.min(fRect.bottom - halfH - 96, e.clientY));
+        const targetX = e.clientX + halfW - 18;
+        const targetY = e.clientY + halfH - 18;
+        const clampedX = Math.max(fRect.left + halfW + 12, Math.min(fRect.right - halfW - 12, targetX));
+        const clampedY = Math.max(fRect.top + halfH + 12, Math.min(fRect.bottom - halfH - 96, targetY));
         const dx = clampedX - baseRect.cx;
         const dy = clampedY - baseRect.cy;
-        tr = Math.max(-7, Math.min(7, (dx - fx) * 0.045));
+        tr = Math.max(-5, Math.min(5, (dx - fx) * 0.025));
         tx = dx;
         ty = dy;
-        if (Math.hypot(e.clientX - lastSwapX, e.clientY - lastSwapY) > 135) {
+        if (Math.hypot(e.clientX - lastSwapX, e.clientY - lastSwapY) > 220) {
           if (lastSwapX > -900) nextShot();
           lastSwapX = e.clientX;
           lastSwapY = e.clientY;
