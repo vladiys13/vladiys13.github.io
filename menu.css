@@ -13,9 +13,12 @@ body>header{
   height:var(--header-h);
   padding:env(safe-area-inset-top) var(--pad) 0;
   font-family:"Helvetica Neue",Arial,sans-serif;
+  background:transparent;
+  pointer-events:none;
   transition:background .25s ease,border-color .25s ease;
   border-bottom:1px solid transparent;
 }
+body>header .stamp,body>header nav>*,body>header .brief{pointer-events:auto}
 .stamp{justify-self:start;display:inline-flex;align-items:baseline;gap:0;width:auto;font:900 clamp(14px,1.25vw,19px)/1 InterBlack,Arial,sans-serif;letter-spacing:-.075em;color:#fff;text-decoration:none;white-space:nowrap;cursor:pointer;user-select:none;-webkit-touch-callout:none;transition:color .25s ease}
 .stamp img{display:block;height:1.05em;width:auto;flex:none;margin-right:-.16em;transform:translateY(.05em);pointer-events:none;filter:brightness(0) invert(1);transition:filter .25s ease}
 .stamp .brand-word{color:inherit}
@@ -29,9 +32,9 @@ body>header nav>*,.brief{
   justify-content:center;
   gap:.32em;
   border-radius:99px;
-  background:#fff;
-  color:#151412;
-  border:1px solid rgba(21,20,18,.14);
+  background:transparent;
+  color:#fff;
+  border:1px solid rgba(255,255,255,.78);
   text-decoration:none;
   cursor:pointer;
   text-transform:uppercase;
@@ -41,16 +44,18 @@ body>header nav>*,.brief{
   line-height:1;
   padding:.48em .92em .46em;
   white-space:nowrap;
-  box-shadow:0 1px 4px rgba(0,0,0,.08);
+  box-shadow:none;
+  --fill:#fff;
+  --type:#151412;
   transition:background .18s,color .18s,border-color .18s,transform .18s;
 }
 
 /* Light surfaces: work grid, world, services, scrolled index, open case */
 :is(body.grid,body.world,body.services)>header,
 body>header.on-light{
-  background:rgba(255,255,255,.94);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
+  background:transparent;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
   border-bottom-color:transparent;
 }
 body:has(#case-modal[open])>header{
@@ -75,20 +80,27 @@ body>header.on-light .stamp img{
 :is(body.grid,body.world,body.services,body:has(#case-modal[open]))>header .brief,
 body>header.on-light nav>*,
 body>header.on-light .brief{
+  background:transparent;
+  color:#151412;
+  border-color:#151412;
+  box-shadow:none;
+  --fill:#151412;
+  --type:#fff;
+}
+
+/* Active page state — consistent across dark and light surfaces */
+body>header nav>[aria-current="page"],
+body>header nav>.is-active{
   background:#fff;
   color:#151412;
-  border-color:rgba(21,20,18,.18);
-  box-shadow:none;
+  border-color:#fff;
+  --fill:#fff;
+  --type:#151412;
 }
-
-/* Subtle accent distinction for Contact CTA without heavy black clash */
-body>header .brief{
-  border-color:rgba(21,20,18,.32);
-}
-
-/* Active page state — consistent across all pages */
-:is(body,body.grid,body.world,body.services)>header nav>[aria-current="page"],
-:is(body,body.grid,body.world,body.services)>header nav>.is-active{
+:is(body.grid,body.world,body.services,body:has(#case-modal[open]))>header nav>[aria-current="page"],
+:is(body.grid,body.world,body.services,body:has(#case-modal[open]))>header nav>.is-active,
+body>header.on-light nav>[aria-current="page"],
+body>header.on-light nav>.is-active{
   background:#151412;
   color:#fff;
   border-color:#151412;
@@ -97,7 +109,8 @@ body>header .brief{
 }
 
 /* Flip hover animation */
-body>header nav>*,.brief,.pill{position:relative;overflow:hidden;--fill:#151412;--type:#fff}
+body>header nav>*,.brief,.pill{position:relative;overflow:hidden}
+.pill{--fill:#151412;--type:#fff}
 .face,.back{display:flex;align-items:center;justify-content:center;gap:inherit;transition:transform .32s cubic-bezier(.2,.7,.2,1),opacity .24s}
 .back{position:absolute;inset:-1px;clip-path:inset(100% 0 0);color:var(--type);background:var(--fill);transform:translateY(.25em);transition:clip-path .33s cubic-bezier(.3,.7,.2,1),transform .33s}
 @media(hover:hover){
