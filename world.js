@@ -5,7 +5,7 @@ const YT_CHANNEL='https://www.youtube.com/@vladiys.effectus';
 const films=[
   {title:'Питер за 3 дня — места из моих сохранёнок',img:'assets/world/piter3.webp',url:'https://youtu.be/wVB44u4rTV0',type:'Влог · 2:53'},
   {title:'Пошёл на горнолыжку через лес (ради 500 ₽)',img:'assets/world/forest500.webp',url:'https://youtu.be/7Pp8wz4Txls',type:'Влог · 2:00'},
-  {title:'Качалка — это скучно. Как я нашёл выход?',img:'assets/world/gymboring.webp',url:'https://youtu.be/ZMrp6QTeRZg',type:'Фильм · 3:11'},
+  {title:'Качалка — это скучно. Как я нашёл выход?',img:'assets/world/gymboring.webp',url:'https://youtu.be/ZMrp6QTeRZg',type:'Влог · 3:11'},
   {title:'Что можно снять на телефон за 8 тысяч',img:'assets/world/phone8k.webp',url:'https://www.youtube.com/shorts/0ae5KjpuwuE',type:'Shorts · Съёмка'},
 ];
 

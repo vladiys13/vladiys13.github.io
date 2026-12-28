@@ -13,7 +13,15 @@ window.VLADIYS_CASES=[
   {id:'mixit',title:'MIXIT',detail:'Аудит и сценарий',services:['strategy']}
 ];
 // Только по старым прямым ссылкам, пока нет материалов для полного кейса.
-window.VLADIYS_ARCHIVE=[];
+window.VLADIYS_ARCHIVE=[
+  {id:'abteam',title:'AB Team',detail:'7 млн подписчиков'},
+  {id:'nevestate',title:'Nevestate'},
+  {id:'odekolon',title:'Одеколон'},
+  {id:'wollmer',title:'Wollmer'},
+  {id:'developer',title:'Девелопер',detail:'Asian Gold'},
+  {id:'qio',title:'QiO+'},
+  {id:'imteam',title:'IMTEAM'}
+];
 document.querySelectorAll('[data-case-count]').forEach(el=>{
   el.textContent=String(window.VLADIYS_CASES.length);
 });
