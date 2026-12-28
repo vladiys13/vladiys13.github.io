@@ -237,16 +237,20 @@ if (finale && finCard && finImg) {
     }
   });
   if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    let fx = 0, fy = 0, tx = 0, ty = 0, tr = 3.5, cr = 3.5, raf = 0;
-    let lastSwapX = -999, lastSwapY = -999, baseRect = null;
+    let fx = 0, fy = 0, tx = 0, ty = 0, tr = 2.5, cr = 2.5, raf = 0;
+    let lastSwapX = -999, lastSwapY = -999, baseRect = null, tracking = false;
+    const measureBase = () => {
+      const r = finCard.getBoundingClientRect();
+      baseRect = { cx: r.left + r.width / 2 - fx, cy: r.top + r.height / 2 - fy };
+    };
     const step = () => {
-      fx += (tx - fx) * 0.14;
-      fy += (ty - fy) * 0.14;
-      cr += (tr - cr) * 0.14;
+      fx += (tx - fx) * 0.34;
+      fy += (ty - fy) * 0.34;
+      cr += (tr - cr) * 0.28;
       finCard.style.setProperty('--fx', fx.toFixed(1) + 'px');
       finCard.style.setProperty('--fy', fy.toFixed(1) + 'px');
       finCard.style.setProperty('--fr', cr.toFixed(2) + 'deg');
-      if (Math.hypot(tx - fx, ty - fy) > 0.35 || Math.abs(tr - cr) > 0.05) {
+      if (Math.hypot(tx - fx, ty - fy) > 0.25 || Math.abs(tr - cr) > 0.04) {
         raf = requestAnimationFrame(step);
       } else {
         raf = 0;
@@ -254,24 +258,26 @@ if (finale && finCard && finImg) {
     };
     finale.addEventListener('pointerenter', () => {
       finShots.forEach(s => { const im = new Image(); im.src = s; });
-      const r = finCard.getBoundingClientRect();
-      baseRect = { cx: r.left + r.width / 2 - fx, cy: r.top + r.height / 2 - fy };
+      measureBase();
+      tracking = true;
     });
     finale.addEventListener('pointermove', e => {
       if (motion.matches || e.pointerType !== 'mouse' || !matchMedia('(min-width:721px)').matches) return;
       if (e.target.closest('.fin-bottom')) {
-        tx = 0; ty = 0; tr = 3.5;
+        tx = 0; ty = 0; tr = 2.5;
       } else {
-        if (!baseRect) {
-          const r = finCard.getBoundingClientRect();
-          baseRect = { cx: r.left + r.width / 2 - fx, cy: r.top + r.height / 2 - fy };
-        }
-        const dx = (e.clientX - baseRect.cx) * 0.65;
-        const dy = (e.clientY - baseRect.cy) * 0.55;
-        tr = Math.max(-9, Math.min(9, (dx - fx) * 0.05 + 2));
+        if (!baseRect) measureBase();
+        const fRect = finale.getBoundingClientRect();
+        const halfW = finCard.offsetWidth / 2;
+        const halfH = finCard.offsetHeight / 2;
+        const clampedX = Math.max(fRect.left + halfW + 12, Math.min(fRect.right - halfW - 12, e.clientX));
+        const clampedY = Math.max(fRect.top + halfH + 12, Math.min(fRect.bottom - halfH - 96, e.clientY));
+        const dx = clampedX - baseRect.cx;
+        const dy = clampedY - baseRect.cy;
+        tr = Math.max(-7, Math.min(7, (dx - fx) * 0.045));
         tx = dx;
         ty = dy;
-        if (Math.hypot(e.clientX - lastSwapX, e.clientY - lastSwapY) > 180) {
+        if (Math.hypot(e.clientX - lastSwapX, e.clientY - lastSwapY) > 135) {
           if (lastSwapX > -900) nextShot();
           lastSwapX = e.clientX;
           lastSwapY = e.clientY;
@@ -280,9 +286,12 @@ if (finale && finCard && finImg) {
       if (!raf) raf = requestAnimationFrame(step);
     });
     finale.addEventListener('pointerleave', () => {
-      tx = 0; ty = 0; tr = 3.5; baseRect = null; lastSwapX = -999;
+      tracking = false;
+      tx = 0; ty = 0; tr = 2.5; baseRect = null; lastSwapX = -999;
       if (!raf && !motion.matches) raf = requestAnimationFrame(step);
     });
+    addEventListener('scroll', () => { if (tracking) baseRect = null; }, { passive: true });
+    addEventListener('resize', () => { baseRect = null; }, { passive: true });
   }
 }
 show(0);

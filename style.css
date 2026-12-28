@@ -284,8 +284,8 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
 #finale{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(600px,90svh,860px);background:#143aff;color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(56px,7vw,96px) var(--pad) clamp(28px,3.2vw,44px)}
 .fin-stage{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:clamp(20px,3vw,44px) 0}
 .fin-title-wrap{position:relative;display:inline-block;max-width:100%}
-#finale h2{margin:0;font:900 clamp(36px,8.5vw,132px)/.85 InterBlack,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.058em;text-transform:uppercase;color:#fff;user-select:none;position:relative;z-index:1}
-.fin-card{position:absolute;right:clamp(-28px,-4.2vw,-72px);top:clamp(-18px,-2.2vw,-36px);z-index:2;width:clamp(124px,13.6vw,198px);aspect-ratio:1/1.08;padding:0;border:0;border-radius:16px;overflow:hidden;background:#0b2299;box-shadow:0 22px 52px rgba(4,12,68,.42);cursor:pointer;transform:translate3d(var(--fx,0px),var(--fy,0px),0) rotate(var(--fr,3.5deg));will-change:transform}
+#finale h2{margin:0;font:900 clamp(36px,9.4vw,148px)/.83 InterBlack,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.06em;text-transform:uppercase;color:#fff;user-select:none;position:relative;z-index:1}
+.fin-card{position:absolute;right:clamp(-24px,-3.6vw,-60px);top:clamp(-14px,-1.8vw,-30px);z-index:2;width:clamp(128px,14vw,206px);aspect-ratio:1/1.06;padding:0;border:0;border-radius:16px;overflow:hidden;background:#0b2299;box-shadow:0 22px 52px rgba(4,12,68,.42);pointer-events:none;transform:translate3d(var(--fx,0px),var(--fy,0px),0) rotate(var(--fr,2.5deg));will-change:transform}
 .fin-card img{display:block;width:100%;height:100%;object-fit:cover}
 .fin-sub{margin:clamp(22px,2.6vw,36px) auto 0;max-width:46ch;font:500 clamp(11px,.9vw,13px)/1.38 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.01em;text-transform:uppercase;color:rgba(255,255,255,.9);text-wrap:balance}
 .fin-sub b{color:#fff;font-weight:700}
@@ -301,7 +301,7 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
 @media(max-width:720px){
  #finale{min-height:78svh;padding:52px var(--pad) 30px}
  #finale h2{font-size:10.7vw;line-height:.88}
- .fin-card{position:relative;right:auto;top:auto;margin:22px auto 0;width:min(44vw,184px);transform:rotate(var(--fr,-2deg))}
+ .fin-card{position:relative;right:auto;top:auto;margin:22px auto 0;width:min(44vw,184px);pointer-events:auto;cursor:pointer;transform:rotate(var(--fr,-2deg))}
  .fin-bottom{grid-template-columns:1fr;gap:16px}
  .fin-meta{padding-bottom:0;justify-content:space-between;font-size:10.5px;gap:12px;flex-wrap:wrap}
 }
