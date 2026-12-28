@@ -22,6 +22,9 @@
 <link rel="stylesheet" href="note.css?v=fix4">
 <link rel="stylesheet" href="contact-card.css?v=folio22">
 <script>
+if(location.protocol!=='file:' && location.pathname.endsWith('/index.html')){
+  history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash);
+}
 if(!location.hash || location.hash==='#top'){
   document.documentElement.classList.add('intro','waiting');
   setTimeout(()=>document.documentElement.classList.remove('waiting'),450);
