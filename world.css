@@ -158,3 +158,29 @@
 }
 
 #gallery[hidden]{display:none}
+
+/* V. INSTAGRAM И ЖАР-ПТИЦА */
+#diary{background:#fff;color:#161616;display:flow-root;padding:clamp(36px,4.5vw,72px) 4vw clamp(56px,7vw,104px);text-align:center}
+#diary .tale{width:min(100%,740px);margin:auto;position:relative;container-type:inline-size;display:grid;grid-template-columns:12% 76% 12%}
+#diary .tale:before,#diary .tale:after{content:"";grid-column:1/-1}
+#diary .tale:before{height:51.4cqw}
+#diary .tale:after{height:21.5cqw}
+#diary .tale .plumes{position:absolute;inset:51.4cqw 0 21.5cqw;pointer-events:none;--bird:url("firebird/sketch.webp");background:var(--bird) center 70.5%/100% 194.55% no-repeat}
+#diary .plumes:before,#diary .plumes:after{content:"";position:absolute;left:0;width:100%;background:var(--bird) center top/100% auto no-repeat}
+#diary .plumes:before{bottom:calc(100% - 1px);height:calc(51.4cqw + 1px)}
+#diary .plumes:after{top:calc(100% - 1px);height:calc(21.5cqw + 1px);background-position:center bottom}
+#diary .ink-replay{position:absolute;top:0;left:0;width:100%;height:51.4cqw;pointer-events:auto;cursor:pointer}
+#diary .window{position:relative;grid-column:2;width:100%;margin:auto;background:#fff;border-radius:4px;border:1px solid #0002;overflow:hidden;padding-bottom:19px}
+#diary .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:7% 8% 18px}
+#diary .feed a{overflow:hidden}
+#diary .feed img{width:100%;aspect-ratio:1;display:block;transition:opacity .25s}
+#diary .feed a:hover img{opacity:.72}
+#diary .profile{display:inline-flex;align-items:center;justify-content:center;border:1px solid #080808;border-radius:99px;padding:7px 16px;font:700 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#080808;text-decoration:none;--fill:#080808;--type:#fff}
+#diary .bird-loop{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#diary .tale img.bird-loop{opacity:0}
+#diary .tale:has(canvas.bird-loop) .plumes{visibility:hidden}
+@media(max-width:720px){
+  #diary{padding-inline:1vw}
+  #diary .feed{margin:5% 4% 12px;gap:2px}
+  #diary .window{padding-bottom:10px}
+}

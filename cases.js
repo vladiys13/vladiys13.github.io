@@ -1,16 +1,16 @@
 // Порядок карточек в каталоге и списке.
 window.VLADIYS_CASES=[
-  {id:'one2fan',title:'One2Fan',detail:'Продюсирование сети из 35+ блогеров',services:['production', 'direction']},
-  {id:'vois',still:4,title:'VOIS',detail:'Цифровые модели для Reels, Shorts и Pinterest',services:['advertising']},
-  {id:'skyeng',title:'Skyeng × AI',detail:'Ролик для конференции в команде Merlin AI',services:['advertising', 'direction']},
-  {id:'crypto-falcon',title:'Crypto Falcon',detail:'YouTube и рекламные интеграции',services:['strategy', 'production']},
-  {id:'brain',title:'Яна Эдельштейн',detail:'Перезапуск трёх YouTube-каналов',services:['strategy']},
-  {id:'zabeg',title:'ЗаБег.РФ',detail:'Анимация для юбилейного полумарафона',services:['advertising']},
-  {id:'usmanova',title:'Екатерина Усманова',detail:'Shorts из десятилетнего архива',services:['direction']},
-  {id:'auto',title:'US Auto App',detail:'Контент для водителей в США',services:['strategy']},
-  {id:'anar-dreams',title:'Anar Dreams',detail:'Пять англоязычных Shorts',services:['advertising', 'direction']},
-  {id:'singapore',title:'Singapore FinTech Festival',detail:'Ролик для стенда за 24 часа',services:['advertising', 'production']},
-  {id:'mixit',title:'MIXIT',detail:'Аудит и сценарий',services:['strategy']}
+  {id:'one2fan',title:'One2Fan',detail:'Руководитель продакшна · 35+ блогеров и 400 млн просмотров в месяц',services:['production', 'direction']},
+  {id:'vois',still:4,title:'VOIS',detail:'Продакшн полного цикла · короткие видео для соцсетей и пины для Pinterest',services:['advertising']},
+  {id:'skyeng',title:'Skyeng × AI',detail:'Концепция и режиссура · ролик с цифровым двойником основателя за 48 часов',services:['advertising', 'direction']},
+  {id:'crypto-falcon',title:'Crypto Falcon',detail:'Креативный продюсер · пошаговые выпуски на YouTube, рост ×13,6 к среднему',services:['strategy', 'production']},
+  {id:'brain',title:'Яна Эдельштейн',detail:'YouTube-продюсирование · 3 канала, 180 видео и 660 тыс. просмотров за 50 дней',services:['strategy']},
+  {id:'zabeg',title:'ЗаБег.РФ',detail:'Идея и AI-анимация · история трёх поколений к десятому полумарафону',services:['advertising']},
+  {id:'usmanova',title:'Екатерина Усманова',detail:'Стратегия и монтаж · серия Shorts из десятилетнего архива в 300+ видео',services:['direction']},
+  {id:'auto',title:'US Auto App',detail:'Контент-стратегия на США · 1,95 млн просмотров за 4 недели, медиана ×8',services:['strategy']},
+  {id:'anar-dreams',title:'Anar Dreams',detail:'Креативная режиссура и монтаж · 5 англоязычных Shorts с AI-аватаром',services:['advertising', 'direction']},
+  {id:'singapore',title:'Singapore FinTech Festival',detail:'Полный цикл за 24 часа · ролик для стенда британской команды Synthar',services:['advertising', 'production']},
+  {id:'mixit',title:'MIXIT',detail:'Креативный аудит и сценарий · посекундный разбор интеграций у блогеров',services:['strategy']}
 ];
 // Только по старым прямым ссылкам, пока нет материалов для полного кейса.
 window.VLADIYS_ARCHIVE=[

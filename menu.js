@@ -47,7 +47,7 @@ for(const el of $$('header nav>*,.brief,.pill,#draft,.round,.down')){
       return;
     }
     const group=el.parentElement;
-    const grouped=group.matches('nav,.arrows,.pills');
+    const grouped=group.matches('nav,.arrows,.pills,.case-channels,.ov-actions');
     const gap=grouped?parseFloat(getComputedStyle(group).columnGap):0;
     const limit=grouped?Math.max(0,(gap-4)/2):el.matches('.brief,.round,.down,.pill')?5:9;
     cap=grouped?Math.max(0,(gap-2)/2):limit*2;

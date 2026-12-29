@@ -1,5 +1,5 @@
-#manifest{background:white;color:#101010;padding:clamp(98px,9vw,180px) var(--pad) 0}
-#manifest article{position:relative;max-width:1450px;margin:auto;padding-bottom:min(21vw,340px);z-index:1;pointer-events:none}
+#manifest{background:white;color:#101010;padding:clamp(98px,9vw,180px) var(--pad) clamp(64px,7vw,110px)}
+#manifest article{position:relative;max-width:1450px;margin:auto;padding-bottom:clamp(110px,11vw,170px);z-index:1;pointer-events:none}
 #manifest p{max-width:18em;font:700 clamp(32px,5.25vw,86px)/1.01 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.066em;text-wrap:pretty;margin-bottom:.62em}
 .initial{display:inline-block;position:relative;font:700 1.21em/.95 Georgia,serif;color:#1c1a18;padding-left:.13em;letter-spacing:0}
 .initial svg{position:absolute;left:-.07em;top:-.06em;width:1em;height:1.13em;stroke:currentColor;stroke-width:2.4;overflow:visible}
@@ -12,7 +12,7 @@
 .sign{display:flex;align-items:center;gap:.45em;color:#1c1a18;font:italic 600 clamp(22px,2.4vw,39px) Georgia;letter-spacing:-.05em;transform:rotate(-4deg);width:fit-content}
 
 #manifest article>*{pointer-events:auto}
-.scrap{position:absolute;right:6%;bottom:4vw;width:21%;padding:.55vw;background:#fff;color:#1c1a18;box-shadow:0 3px 14px #0002;transform:rotate(6deg);font:italic clamp(15px,1.52vw,25px)/1.65 Georgia;isolation:isolate}
+.scrap{position:absolute;right:2%;bottom:0;width:clamp(180px,19vw,270px);padding:.55vw;background:#fff;color:#1c1a18;box-shadow:0 3px 14px #0002;transform:rotate(5deg);font:italic clamp(14px,1.35vw,22px)/1.6 Georgia;isolation:isolate}
 .scrap img{width:100%;display:block}
 .scrap img:first-child{position:absolute;top:-6%;right:14%;transform:rotate(-14deg);z-index:-1;box-shadow:0 2px 6px #0002;transition:transform .4s}
 .scrap:before{content:"";position:absolute;left:29%;top:-5%;width:39%;height:11%;background:#dfd3b3ab;transform:rotate(-11deg)}
@@ -23,14 +23,13 @@
 #drafts .row{margin:0;font-size:18px}
 #drafts img{display:block;width:100%;height:min(68svh,64vw);object-fit:contain;margin:8px auto}
 @media(max-width:850px){
- #manifest article{padding-bottom:40vw}
- .scrap{width:38%;bottom:7vw;right:4%;padding:4px}
+ #manifest article{padding-bottom:0}
+ .scrap{position:relative;right:auto;bottom:auto;display:block;width:min(52%,230px);margin:28px 0 0 auto;padding:6px}
  .sign{font-size:19px}
  #manifest p{font-size:clamp(27px,7vw,50px)}
 }
 @media(max-width:540px){
- #manifest article{padding-bottom:63vw}
- .scrap{width:54%;bottom:8vw}
+ .scrap{width:min(62%,210px);margin-top:24px}
 }
 #diary{background:#fff;color:#161616;display:flow-root;padding:0 4vw 8vw;text-align:center}
 .window{width:min(100%,560px);margin:auto;border-radius:12px;border:1px solid #0002;overflow:hidden;padding-bottom:19px;box-shadow:0 12px 42px #2419091a,0 2px 6px #0001}
@@ -59,15 +58,7 @@
 .plumes:before,.plumes:after{content:"";position:absolute;left:0;width:100%;background:var(--bird) center top/100% auto no-repeat}
 .plumes:before{bottom:calc(100% - 1px);height:calc(51.4cqw + 1px)}
 .plumes:after{top:calc(100% - 1px);height:calc(21.5cqw + 1px);background-position:center bottom}
-#diary .tale{margin-top:calc(-1 * min(21vw,340px) - 25px)}
-@media(max-width:850px){
- #diary .tale{margin-top:-33vw}
- .scrap{width:29%;bottom:16vw}
-}
-@media(max-width:540px){
- #diary .tale{margin-top:-48vw}
- .scrap{width:31%;bottom:36vw;right:3.5%}
-}
+
 .ink-replay{position:absolute;top:0;left:0;width:100%;height:51.4cqw;pointer-events:auto;cursor:pointer}
 .tale .window{position:relative;grid-column:2;width:100%;background:white;border-radius:4px;box-shadow:none}
 .tale:has(.large){width:min(100%,1050px)}

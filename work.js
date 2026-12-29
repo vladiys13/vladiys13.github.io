@@ -14,6 +14,7 @@ const richCases={
   "one2fan": {
     "layout": "reels-row",
     "heroMinimal": true,
+    "focus": "РУКОВОДИТЕЛЬ ПРОДАКШНА · США, ЕВРОПА, АЗИЯ",
     "metric": "400 млн просмотров в месяц по всей сети",
     "kind": "РУКОВОДИТЕЛЬ ПРОДАКШНА",
     "manifesto": {
@@ -21,10 +22,23 @@ const richCases={
       "body": "Каждую неделю больше 35 блогеров получали от меня ответ на этот вопрос."
     },
     split:{
+      layout:'overview',
       work:'Креативная стратегия, продюсирование, руководство продакшном',
-      layout:'brief',
-      task:'Наладить регулярный выпуск коротких видео для зрителей в США, Европе и Азии.',
-      approach:'Я предлагал блогерам идеи, подбирал треки и показывал, с какого кадра начать. Ещё до съёмки продумывал несколько вариантов монтажа и расписывал, какие кадры нужны для каждого. Так мы с командой собирали до трёх версий ролика без досъёмок.'
+      contributionTitle:'Подход',
+      thesis:'Выстроил производство коротких видео для 35+ блогеров One2Fan. Вместе с командой превращал повседневные съёмки и архивные кадры в короткие истории.',
+      scope:[
+        'КРЕАТИВНОЕ РУКОВОДСТВО',
+        'ПЛЕЙБУКИ И ИДЕИ ДЛЯ АВТОРОВ',
+        'ПЕРЕМОНТАЖ АРХИВНЫХ ВИДЕО',
+        'УПРАВЛЕНИЕ ПОСТПРОДАКШНОМ'
+      ],
+      task:'В ленте сотни похожих танцев и лайфстайл-роликов. Как зацепить зрителя с первых секунд? Команда One2Fan хотела помочь блогерам чаще выпускать видео без сложных съёмок. Авторам нужны были свежие идеи и для новых роликов, и для тех, что уже лежали в архиве.',
+      contribution:[
+        'Иногда весь сюжет помещался в одну подпись. В кадре мог быть обычный танец или прогулка по улице. Я искал, какую деталь добавить в текст, чтобы зритель заметил в происходящем конфликт или уловил самоиронию автора.',
+        'Такие приёмы я собрал в плейбуки для авторов. Каждую неделю предлагал блогерам идеи для съёмок, а в архиве искал кадры, которым можно было придать новый смысл. Отобранные видео передавал монтажёрам с отдельным ТЗ на перемонтаж.',
+        'Я перестроил работу постпродакшна, и команда стала выпускать втрое больше роликов без дополнительных съёмок.'
+      ],
+      outcome:'Сеть вышла на 400 млн органических просмотров в месяц. От 11% до 15,8% зрителей, перешедших по ссылкам из роликов на One2Fan, регистрировались на платформе.'
     },
     "gallery": [
       { "type": "video", "src": "assets/o2f/o2f-v1.mp4", "label": "40,2 млн просмотров" },
@@ -40,7 +54,7 @@ const richCases={
     ],
     "stats": [
       ["400", "Просмотров в месяц", "млн"],
-      ["×3", "Объём выпуска"],
+      ["17,9", "Подписчиков у блогеров", "млн"],
       ["−70%", "Расходы на монтаж"]
     ],
     "archive": {
@@ -61,6 +75,7 @@ const richCases={
   },
   "crypto-falcon": {
     layout:'episodes',
+    focus:'КРЕАТИВНЫЙ ПРОДЮСЕР · YOUTUBE · 2025',
     gallery:[
       {id:'Cy-yMIGyDVg',start:27,title:'Как купить крипту на Bybit с телефона?'},
       {id:'DMyxxMsXF3Q',start:1,title:'Как вывести деньги с биржи на карту без блокировки счёта?',featuredResult:true}
@@ -74,10 +89,22 @@ const richCases={
       body:'Как купить крипту с телефона? А как потом вывести деньги? Для Crypto Falcon я превратил вопросы новичков в серию выпусков на YouTube.'
     },
     split:{
-      layout:'brief',
+      layout:'overview',
+      contributionTitle:'Подход',
       work:'Креативная стратегия, продюсирование, рекламные интеграции',
-      task:'Привлечь новую аудиторию в Telegram-канал Crypto Falcon и увеличить количество регистраций на Bybit по реферальной ссылке проекта.',
-      approach:'За основу я взял вопросы, с которыми сталкиваются новички в криптовалюте. Вместе с командой мы превратили их в серию пошаговых видео с мемами, разбором типичных ошибок и нативными интеграциями Bybit и Telegram-канала.'
+      thesis:'Пошаговые YouTube-выпуски для Crypto Falcon, собранные вокруг реальных вопросов и страхов новичков на бирже.',
+      scope:[
+        'КРЕАТИВНАЯ СТРАТЕГИЯ КАНАЛА',
+        'СЦЕНАРИИ И ПРОДЮСИРОВАНИЕ',
+        'НАТИВНЫЕ ИНТЕГРАЦИИ',
+        'УПАКОВКА ПОД ПОИСК YOUTUBE'
+      ],
+      task:'Привлечь новую аудиторию в Telegram-канал Crypto Falcon и увеличить количество регистраций на бирже Bybit по реферальной ссылке проекта.',
+      contribution:[
+        'Вместо сложных обзорных лекций в кадре мы взяли самые частые запросы аудитории: как купить крипту с телефона и как вывести деньги с биржи на карту без блокировки счёта.',
+        'Вместе с командой превратили эти темы в пошаговые ролики с мемами, разбором типичных ошибок и естественными переходами в Telegram-канал и на Bybit. Параллельно обновил заголовки и обложки под поисковые запросы YouTube.'
+      ],
+      outcome:'Выпуск про вывод денег на карту набрал в 13,6 раза больше просмотров, чем в среднем по каналу по данным vidIQ, и продолжил приводить целевых зрителей из поиска.'
     },
     facts:[
       ['Клиент','Crypto Falcon'],
@@ -90,6 +117,7 @@ const richCases={
   },
   "brain": {
     "layout": "episodes",
+    "focus": "YOUTUBE-ПРОДЮСИРОВАНИЕ · 3 КАНАЛА · 2026",
     "gallery": [
       {"id": "gY2dNMSQxeQ", "start": 0, "title": "Яна Эдельштейн — выпуск на YouTube"}
     ],
@@ -110,10 +138,23 @@ const richCases={
       "channels": ["yanaedelshtein", "nauka.budushego", "secret_materials"]
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Контент-стратегия, YouTube-продюсирование",
-      "task": "Выстроить системный выпуск контента на трёх YouTube-каналах и вырастить органический охват.",
-      "approach": "Отвечал за контент-сетку: подбирал темы, распределял ролики и график выхода между каналами. Перемонтировал записи эфиров, адаптировал публикации из Instagram и Telegram под YouTube, делал обложки и оптимизировал видео под поиск."
+      "thesis": "Перезапуск и ведение сразу трёх YouTube-каналов Яны Эдельштейн на архивных материалах команды.",
+      "scope": [
+        "КОНТЕНТ-СТРАТЕГИЯ НА ТРИ КАНАЛА",
+        "ПЕРЕСБОРКА АРХИВА И ЭФИРОВ",
+        "МОНТАЖ SHORTS И ВЫПУСКОВ",
+        "УПАКОВКА И ПОИСК YOUTUBE"
+      ],
+      "channels": ["yanaedelshtein", "nauka.budushego", "secret_materials"],
+      "task": "Вернуть регулярный выход видео и вырастить органические охваты сразу на трёх YouTube-каналах проекта без новых съёмок с экспертом.",
+      "contribution": [
+        "Взял все три канала в одни руки. Чтобы площадки росли равномерно, подбирал темы и собирал Shorts в связке с теми большими выпусками, которые уже лежали на каждом конкретном канале.",
+        "Перемонтировал записи прямых эфиров и адаптировал материалы из Instagram и Telegram под формат YouTube. За 50 дней собрал и опубликовал 177 Shorts и три полных выпуска, оформил обложки и настроил заголовки под поиск."
+      ],
+      "outcome": "Суммарные просмотры выросли в 2,1 раза и достигли 660 тыс. за 50 дней, просмотры в Shorts увеличились в 4,8 раза, а каналы прибавили 3,3 тыс. новых подписчиков."
     },
     "stats": [
       [
@@ -134,6 +175,7 @@ const richCases={
   },
   "auto": {
     "layout": "episodes",
+    "focus": "КОНТЕНТ-СТРАТЕГИЯ · РЫНОК США · 2026",
     "gallery": [
       {"id": "_XX9vMeZhKA", "start": 0, "title": "US Auto App — видеоразбор"}
     ],
@@ -153,10 +195,22 @@ const richCases={
       "body": "В машине уже есть спидометр. Как убедить водителя платить 8 долларов за такой же на iPhone?"
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Контент-стратегия, тестирование креативов",
-      "task": "Привлечь платных подписчиков из США без новых съёмок. В роликах мы предлагали зрителям запросить гайд по безопасности, а через него знакомили с приложением.",
-      "approach": "На 11 аккаунтах я тестировал разные варианты начала ролика. Лучше всего работал вид из-за руля при дневном свете. В одном видео про мотоцикл мы назвали мощность и только потом уточнили, что речь об одном цилиндре. Зрители принялись считать и спорить."
+      "thesis": "Продвижение мобильного спидометра на рынок США через сеть коротких видео без единой новой съёмки.",
+      "scope": [
+        "КОНТЕНТ-СТРАТЕГИЯ НА РЫНОК США",
+        "ТЕСТИРОВАНИЕ КРЕАТИВОВ",
+        "ВОРОНКА В ПОДПИСКУ ЧЕРЕЗ ГАЙД",
+        "ПРОДАКШН SHORTS И REELS"
+      ],
+      "task": "В каждой машине уже есть спидометр. Нужно было убедить водителей из США платить 8 долларов за такое же приложение на iPhone и приводить платных подписчиков на готовых исходниках.",
+      "contribution": [
+        "Построил воронку через пользу: в роликах мы предлагали зрителям забрать бесплатный гайд по безопасности на дороге, а уже внутри знакомили их с приложением.",
+        "На одиннадцати аккаунтах тестировал разные заходы первых секунд. Лучше всего сработали кадры из-за руля при дневном свете и байт на спор в комментариях. В одном из роликов про мотоцикл мы назвали мощность двигателя и лишь потом уточнили, что речь об одном цилиндре, после чего зрители массово пошли считать и спорить под видео."
+      ],
+      "outcome": "Сеть собрала 1,95 млн просмотров за четыре недели при восьмикратном росте медианы на ролик. Пять видео пробили отметку в 100 тыс. просмотров, а лучший выпуск набрал 413 тыс. просмотров и 690 комментариев."
     },
     "stats": [
       [
@@ -169,13 +223,15 @@ const richCases={
         "Рост медианы просмотров на ролик"
       ],
       [
-        "690",
-        "Комментариев под роликом о мотоцикле"
+        "413",
+        "Лучший ролик в сетке",
+        "тыс."
       ]
     ]
   },
   "mixit": {
     "layout": "default",
+    "focus": "КРЕАТИВНЫЙ АУДИТ И СЦЕНАРИЙ · БЬЮТИ · 2026",
     "metric": "Два разбора и сценарий интеграции",
     "kind": "АУДИТ РЕКЛАМЫ У БЛОГЕРОВ",
     "facts": [
@@ -191,14 +247,26 @@ const richCases={
       "body": "В моём сценарии для Eva Energy Ева украшает сумку брелоками. Только когда она снимает крышку, становится понятно, что брелок с ракушкой на самом деле солнцезащитный стик MIXIT."
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Креативный аудит, сценарии",
-      "task": "За день разобрать два рекламных ролика MIXIT и написать сценарий на 30 секунд для Eva Energy.",
-      "approach": "Я разобрал оба ролика по секундам и показал, где зритель теряет продукт из виду. Для Евы взял за основу её рубрику о переделке вещей. Стик появляется в тот момент, когда она выбирает украшения для сумки."
+      "thesis": "Посекундный разбор блогерских интеграций MIXIT и сценарий нативной рекламы, где продукт встроен в действие.",
+      "scope": [
+        "КРЕАТИВНЫЙ АУДИТ ИНТЕГРАЦИЙ",
+        "РАЗБОР МОНТАЖА И УДЕРЖАНИЯ",
+        "СЦЕНАРИЙ НАТИВНОЙ РЕКЛАМЫ",
+        "РАСКАДРОВКА И РЕФЕРЕНСЫ"
+      ],
+      "task": "За сутки разобрать два вышедших рекламных ролика MIXIT у блогеров, найти точки потери внимания и предложить новый тридцатисекундный сценарий для Eva Energy.",
+      "contribution": [
+        "Отсмотрел интеграции со стиком SPF и зубной пастой по секундам. Прямо поверх стоп-кадров отметил места, где упаковка выпадает из фокуса, крупный план лица перетягивает внимание с продукта, а лишние реплики тормозят динамику.",
+        "Для Eva Energy вписал рекламу в её привычную рубрику про обвесы на сумку. В начале ролика Ева цепляет на ручку брелок с ракушкой, и только когда она снимает крышку и проводит стиком поверх макияжа, зритель понимает, что это защита от солнца MIXIT."
+      ]
     }
   },
   "usmanova": {
     "layout": "reels-strip",
+    "focus": "КОНТЕНТ-СТРАТЕГИЯ, СЦЕНАРИЙ И МОНТАЖ · BIRCH · 2026",
     "metric": "Более 300 видео в архиве",
     "kind": "КОНТЕНТ-СТРАТЕГИЯ · ФИТНЕС",
     "facts": [
@@ -222,14 +290,26 @@ const richCases={
       "body": "За десять лет на канале Екатерины Усмановой накопилось больше 300 видео. Из фрагментов разных тренировок я собрал новую серию Shorts."
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Контент-стратегия, сценарий, монтаж",
-      "task": "Вернуть внимание к полным тренировкам на YouTube без новых съёмок.",
-      "approach": "Я пересматривал старые тренировки и придумывал, как по-новому раскрыть каждую тему. Сценарий собирал прямо на монтаже. Мог взять объяснение Екатерины из одного выпуска, а показ упражнения из другого. Для одного из роликов я восстановил её голос с помощью ИИ."
+      "thesis": "Новая серия динамичных Shorts для фитнес-канала Екатерины Усмановой, собранная целиком из старых выпусков.",
+      "scope": [
+        "РАБОТА С ВИДЕОАРХИВОМ",
+        "ДРАМАТУРГИЯ И СБОРКА НА МОНТАЖЕ",
+        "СИНТЕЗ И РЕСТАВРАЦИЯ ГОЛОСА",
+        "КОНТЕНТ-СТРАТЕГИЯ ДЛЯ YOUTUBE"
+      ],
+      "task": "Вернуть внимание зрителей к полным тренировкам на YouTube-канале с десятилетней историей, используя накопленную базу из 300+ видео без новых съёмок с экспертом.",
+      "contribution": [
+        "Отсматривал архивные тренировки разных лет и искал, как заново подать знакомые темы в коротком формате. Новые сюжеты собирал прямо на монтаже: голосовое объяснение Екатерины мог взять из одного выпуска, а наглядный показ техники из другого.",
+        "Там, где между кусками разных лет не хватало смысловой связки или чистого звука, дособирал фразы голосом Екатерины с помощью ИИ."
+      ]
     }
   },
   "anar-dreams": {
     "layout": "reels-strip",
+    "focus": "КРЕАТИВНАЯ РЕЖИССУРА И МОНТАЖ · MERLIN AI · 2023",
     "metric": "5 роликов",
     "kind": "АНГЛОЯЗЫЧНЫЕ SHORTS",
     "facts": [
@@ -253,14 +333,26 @@ const richCases={
       "body": "С этой фразы начинается один из пяти англоязычных Shorts, которые мы сделали в Merlin AI. Во всех пяти роликах со зрителями говорит цифровой двойник Анара."
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Креативная режиссура, монтаж",
-      "task": "Заинтересовать англоязычных зрителей нейросетями и побудить их перейти из Shorts на бесплатный курс Анара.",
-      "approach": "Я редактировал сценарии команды, согласовывал варианты аватара и подбирал кадры. В одном ролике Анар говорит прямо в камеру. В другом я оставил его в маленьком круге в углу, а на весь экран показал человека, который спит среди пачек денег. Монтаж и финальные правки всех пяти роликов я взял на себя."
+      "thesis": "Серия англоязычных Shorts с цифровым двойником Анара для запуска воронки на зарубежную аудиторию.",
+      "scope": [
+        "РЕДАКТУРА СЦЕНАРИЕВ НА АНГЛИЙСКОМ",
+        "КРЕАТИВНАЯ РЕЖИССУРА",
+        "РАБОТА С AI-АВАТАРОМ",
+        "ФИНАЛЬНЫЙ МОНТАЖ"
+      ],
+      "task": "Зацепить англоязычных зрителей темой нейросетей в коротких видео и перевести их на бесплатный курс автора без живых съёмок.",
+      "contribution": [
+        "В 2023 году цифровые аватары были ещё ранними, поэтому статичная говорящая голова сразу выдавала генерацию. Я выстроил режиссуру и монтаж так, чтобы искусственность не бросалась в глаза, а внимание с первой секунды забирал хук: один из роликов стартует прямо с фразы «Закрой это видео».",
+        "В каждом выпуске менял композицию кадра. В одной сцене цифровой двойник Анара говорит крупным планом, а в другой уходит в небольшой круг в углу экрана, пока на весь кадр герой спит среди пачек денег. Весь монтаж и чистовую доработку пяти роликов сделал сам."
+      ]
     }
   },
   "singapore": {
     "layout": "cinema",
+    "focus": "ПРОДЮСИРОВАНИЕ И ПОЛНЫЙ ЦИКЛ · СИНГАПУР · 2023",
     "metric": "Ролик для стенда за 24 часа",
     "kind": "СОБЫТИЕ · СИНГАПУР",
     "facts": [
@@ -280,14 +372,28 @@ const richCases={
       "body": "За 24 часа я сам сделал ролик для стенда Synthar на Singapore FinTech Festival. Пока работал, напрямую обсуждал с британской командой сценарий, показывал монтаж и сразу вносил правки."
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Продюсирование, AI-продакшн полного цикла",
-      "task": "За несколько секунд показать посетителям выставки, как Synthar создаёт видео с цифровым ведущим. Ролик должен был быть понятен и без звука.",
-      "approach": "Я написал сценарий, создал аватара и синтезировал голос. В начале ролика ведущий говорит на нескольких языках. Дальше я показал, как пользователь выбирает сценарий и получает готовое видео на почту. При монтаже вынес ключевые фразы на экран крупным текстом. После показа ролика на стенде команда Synthar продемонстрировала технологию вживую на сцене фестиваля."
-    }
+      "thesis": "Проморолик цифрового ведущего Synthar для выставочного стенда на международном форуме в Сингапуре.",
+      "scope": [
+        "СЦЕНАРИЙ НА АНГЛИЙСКОМ ЯЗЫКЕ",
+        "СОЗДАНИЕ AI-ВЕДУЩЕГО И ОЗВУЧКИ",
+        "ТИПОГРАФИКА ДЛЯ ЭКРАНА БЕЗ ЗВУКА",
+        "ПРОДАКШН ПОЛНОГО ЦИКЛА"
+      ],
+      "task": "В сжатый срок собрать видео для экрана на Singapore FinTech Festival, которое за несколько секунд объясняет проходящим мимо гостям принцип работы сервиса Synthar.",
+      "contribution": [
+        "В шумном павильоне выставки звук с экрана никто не слышит, поэтому я выстроил ролик вокруг наглядного интерфейса и крупной типографики. Показал весь путь пользователя от ввода текста до готового видео на почте так, чтобы суть продукта считывалась с любого места.",
+        "Весь цикл от англоязычного сценария и сборки цифрового ведущего до синтеза речи и монтажа вёл один. По ходу работы напрямую связывался с британской командой Synthar, показывал черновые сборки и сразу вносил правки."
+      ],
+      "outcome": "От постановки задачи до готового файла прошло ровно 24 часа. Ролик крутился на стенде компании, после чего команда Synthar вживую показала технологию на сцене фестиваля."
+    },
+    "stats": [["24", "Часа от задачи до готового ролика на стенде"]]
   },
   "skyeng": {
     "layout": "cinema",
+    "focus": "КОНЦЕПЦИЯ И КРЕАТИВНАЯ РЕЖИССУРА · MERLIN AI · 2023",
     "metric": "Ролик за 48 часов",
     "kind": "AI-ПРОДАКШН · КОНФЕРЕНЦИЯ",
     "facts": [
@@ -307,14 +413,26 @@ const richCases={
       "body": "Основатель Skyeng переходит с английского на испанский, а потом на китайский. Всё это время в кадре его цифровой двойник."
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "Разработка концепции, креативная режиссура",
-      "task": "В 2023 году бизнес только присматривался к генеративному ИИ. На конференции нужно было показать, как цифровой двойник уже тогда мог заменить ведущего в кадре и ускорить выпуск видео на разных языках.",
-      "approach": "Я предложил показать за спиной ведущего историю технического прогресса от изобретения лампочки до запуска спутника. А будущее всё это время было в центре кадра. Сам ведущий был цифровым двойником."
+      "thesis": "Открывающий ролик для профильной конференции о том, как генеративный ИИ меняет образование и коммуникацию.",
+      "scope": [
+        "РАЗРАБОТКА КОНЦЕПЦИИ",
+        "КРЕАТИВНАЯ РЕЖИССУРА",
+        "РАБОТА С МУЛЬТИЯЗЫЧНЫМ АВАТАРОМ",
+        "AI-ПРОДАКШН ДЛЯ СЦЕНЫ"
+      ],
+      "task": "В 2023 году рынок только присматривался к нейросетям. За двое суток нужно было собрать для большого экрана наглядный ролик о том, на что уже способен цифровой двойник реального спикера.",
+      "contribution": [
+        "Придумал центральный приём ролика: основатель Skyeng в кадре свободно переходит с английского языка на испанский, а затем на китайский, пока за его спиной сменяются вехи технического прогресса от первой лампочки до запуска спутника.",
+        "Режиссуру выстроил вокруг финального твиста. Зрители в зале следили за сменой эпох на фоне и только в конце понимали, что перед ними всё это время выступал не живой основатель, а его цифровой двойник."
+      ]
     }
   },
   "zabeg": {
     "layout": "centered",
+    "focus": "ИДЕЯ, РЕЖИССУРА И AI-АНИМАЦИЯ · 2025",
     "metric": "Анимация · 60 секунд",
     "kind": "AI-АНИМАЦИЯ · ЗАБЕГ.РФ",
     "facts": [
@@ -333,34 +451,53 @@ const richCases={
       "body": "К десятому полумарафону «ЗаБег.РФ» мы придумали историю о семье, в которой на старт выходят сразу три поколения."
     },
     "split": {
-      "layout": "brief",
+      "layout": "overview",
+      "contributionTitle": "Подход",
       "work": "AI-продакшн полного цикла",
-      "task": "За минуту показать, как полумарафон объединяет людей, даже если между ними тысячи километров.",
-      "approach": "Отец с сыном бегут на Алтае, а бабушка с внуком бегут по Барселоне. Я подобрал кадры так, чтобы один герой продолжал движение другого. Так кажется, будто все они бегут вместе."
+      "thesis": "Минутная анимационная история о беге, который связывает близких людей через города и часовые пояса.",
+      "scope": [
+        "ИДЕЯ И СЦЕНАРИЙ",
+        "ГЕНЕРАЦИЯ ГЕРОЕВ И ЛОКАЦИЙ",
+        "МОНТАЖ ЧЕРЕЗ ДВИЖЕНИЕ",
+        "AI-АНИМАЦИЯ ПОЛНОГО ЦИКЛА"
+      ],
+      "task": "К юбилейному десятому полумарафону «ЗаБег.РФ» показать в коротком ролике, как общий старт объединяет семью, даже если в день забега между родными тысячи километров.",
+      "contribution": [
+        "Собрали сюжет вокруг трёх поколений одной семьи: отец с сыном выходят на пробежку в горах Алтая, а бабушка с внуком бегут по улицам Барселоны.",
+        "Все сцены сгенерировал и выстроил по крупности так, чтобы шаг одного героя в конце кадра точно подхватывал следующий герой уже в другой точке мира. За счёт непрерывного движения возникает ощущение, что вся семья бежит одну дистанцию плечом к плечу."
+      ]
     }
   },
   vois:{
     layout:'reels-row',
     heroMinimal:true,
+    focus:'АВТОР РОЛИКОВ · 2025',
     metric:'3 ролика за день',
     kind:'БЬЮТИ · СОЛО-ПРОДАКШН',
-    desc:'Для VOIS я сам создавал цифровых двойников моделей, писал сценарии, генерировал кадры и монтировал ролики.',
-    manifesto:{
-      title:'3 РОЛИКА ЗА ДЕНЬ.',
-      body:'Для VOIS я в одиночку делал Reels и Shorts с цифровыми двойниками моделей. Ещё я подготовил серию пинов для Pinterest.'
-    },
+    desc:'Серия коротких видео и пинов о косметике VOIS.',
     split:{
-      work:'Оцифровка моделей, сценарии, генерация кадров с помощью ИИ, монтаж',
-      layout:'brief',
-      task:'Наладить ежедневный выпуск роликов о косметике VOIS без съёмок.',
-      approach:'Я сам оцифровал моделей. Затем для каждого ролика писал сценарий, генерировал кадры с помощью ИИ и монтировал видео.'
+      work:'Сценарии, генерация кадров, монтаж и дизайн пинов',
+      layout:'overview',
+      contributionTitle:'Подход',
+      thesis:'Как рассказать о косметике с помощью ИИ, сохранив доверие зрителя.',
+      scope:[
+        'КРЕАТИВНАЯ КОНЦЕПЦИЯ',
+        'СЦЕНАРИИ И AI-ПРОДАКШН',
+        'МОНТАЖ',
+        'ПИНЫ ДЛЯ PINTEREST'
+      ],
+      task:'Наладить регулярный выпуск коротких видео о продуктах VOIS без студийных съёмок и отдельной команды.',
+      contribution:[
+        'Я решил не врать зрителю и не пытаться выдать ИИ-аватары за живых блогеров с отзывами. Вместо этого подобрал форматы и концепции под саму технологию, чтобы ролики держали внимание до конца и набирали просмотры.',
+        'Поскольку генеративное видео тогда ещё было сырым, шероховатости я прятал за счёт визуала и плотного монтажа. Весь цикл от идеи и сценария до сборки кадров и монтажа вёл сам в темпе до трёх роликов за день, а отдельно сделал серию из десяти пинов для Pinterest.'
+      ]
     },
     facts:[
       ['Клиент','VOIS'],
       ['Год','2025'],
       ['Моя роль','Автор роликов и пинов'],
       ['Направление','Beauty'],
-      ['Формат','Reels, Shorts и пины для Pinterest']
+      ['Формат','Короткие видео для соцсетей и пины для Pinterest']
     ],
     gallery:[
       {type:'video',src:'assets/videos/vois-keratin.mp4',poster:'assets/videos/vois-keratin.jpg',label:'01 · Кератин'},
@@ -728,12 +865,16 @@ function createHoverVideoThumb(shot,caseObj,richObj){
   box.setAttribute('aria-label','Развернуть видео '+(shot.label||caseObj.title));
 
   const v=document.createElement('video');
-  v.src=shot.src;
+  v.src=shot.poster?shot.src:shot.src+'#t=0.1';
   if(shot.poster)v.poster=shot.poster;
   v.muted=true;
+  v.defaultMuted=true;
   v.loop=true;
   v.playsInline=true;
-  v.preload='metadata';
+  v.setAttribute('muted','');
+  v.setAttribute('playsinline','');
+  v.setAttribute('webkit-playsinline','');
+  v.preload=shot.poster?'metadata':'auto';
 
   const hint=document.createElement('span');
   hint.className='ea-thumb-hint';
@@ -800,10 +941,10 @@ function openCase(i,push=true){
   const leadEl=modal.querySelector('.case-lead');
   const showcaseEl=modal.querySelector('.case-showcase');
   const minimalHero=Boolean(rich?.heroMinimal);
+  const isOverview=rich?.split?.layout==='overview';
   editorialEl.classList.toggle('is-hero-minimal',minimalHero);
+  editorialEl.classList.toggle('is-overview',isOverview);
   modal.querySelector('.crumb-path').innerHTML='РАБОТЫ / <b>'+c.title.toUpperCase()+'</b>';
-  kickerEl.hidden=true;
-  kickerEl.textContent='';
   const titleEl=modal.querySelector('#case-name');
   titleEl.setAttribute('aria-label',c.title);
   titleEl.classList.toggle('long-title',c.title.split(' ').some(word=>word.length>10));
@@ -817,9 +958,11 @@ function openCase(i,push=true){
       return `<span class="title-word" aria-hidden="true">${chars}</span>`;
     }).join(' ');
   }
-  const hasManifesto=Boolean(rich?.manifesto);
+  kickerEl.textContent=(rich?.focus||'').split(' · ')[0];
+  kickerEl.hidden=!kickerEl.textContent;
+  const hasManifesto=Boolean(rich?.manifesto) && !isOverview;
   leadEl.textContent=rich?.desc||c.detail||'';
-  leadEl.hidden=hasManifesto||!leadEl.textContent;
+  leadEl.hidden=hasManifesto||isOverview||!leadEl.textContent;
   if(minimalHero)showcaseEl.after(leadEl);
   else heroEl.append(leadEl);
   const shots=rich?.gallery??[];
@@ -855,11 +998,14 @@ function openCase(i,push=true){
       });
       const img=new Image();
       img.alt='';
-      const sizes=id==='_XX9vMeZhKA'?['hqdefault']:['maxresdefault','sddefault','hqdefault'];
+      const sources=[
+        'assets/cases/yt-'+id+'.jpg',
+        ...(id==='_XX9vMeZhKA'?['hqdefault']:['maxresdefault','sddefault','hqdefault']).map(size=>'https://i.ytimg.com/vi/'+id+'/'+size+'.jpg')
+      ];
       function nextPreview(){
-        const size=sizes.shift();
-        if(size){
-          img.src='https://i.ytimg.com/vi/'+id+'/'+size+'.jpg';
+        const src=sources.shift();
+        if(src){
+          img.src=src;
           return;
         }
         const label=document.createElement('span');
@@ -908,18 +1054,19 @@ function openCase(i,push=true){
   }
 
   const manifestoEl=modal.querySelector('.case-manifesto');
-  if(rich?.manifesto){
+  if(rich?.manifesto && !isOverview){
     manifestoEl.hidden=false;
     const m=rich.manifesto;
     manifestoEl.innerHTML=`<h3 class="manifesto-title">${m.title}</h3>${m.mark?`<img class="manifesto-mark" src="${m.mark}" alt="">`:''}<p class="manifesto-body">${m.body}</p>${m.credit?`<p class="manifesto-credit">${m.credit}</p>`:''}`;
     if(m.breakdown){
-      manifestoEl.insertAdjacentHTML('beforeend', `<div class="case-channels"><a href="${m.breakdown}" target="_blank" rel="noopener noreferrer">СМОТРЕТЬ РАЗБОР</a></div>`);
+      manifestoEl.insertAdjacentHTML('beforeend', `<div class="case-channels"><a class="pill" href="${m.breakdown}" target="_blank" rel="noopener noreferrer">СМОТРЕТЬ РАЗБОР</a></div>`);
     }
     if(m.channels){
       const links=document.createElement('div');
       links.className='case-channels';
       for(const handle of m.channels){
         const link=document.createElement('a');
+        link.className='pill';
         link.href='https://www.youtube.com/@'+handle;
         link.textContent='@'+handle;
         link.target='_blank';
@@ -928,6 +1075,22 @@ function openCase(i,push=true){
       }
       manifestoEl.append(links);
     }
+    if(window.initMenu && initMenu.settings)initMenu(initMenu.settings,manifestoEl);
+  }else if(isOverview && (rich?.split?.channels?.length || rich?.manifesto?.channels?.length)){
+    manifestoEl.hidden=false;
+    const links=document.createElement('div');
+    links.className='case-channels';
+    for(const handle of (rich.split.channels||rich.manifesto.channels)){
+      const link=document.createElement('a');
+      link.className='pill';
+      link.href='https://www.youtube.com/@'+handle;
+      link.textContent='@'+handle;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      links.append(link);
+    }
+    manifestoEl.replaceChildren(links);
+    if(window.initMenu && initMenu.settings)initMenu(initMenu.settings,manifestoEl);
   }else{
     manifestoEl.hidden=true;
     manifestoEl.replaceChildren();
@@ -937,6 +1100,7 @@ function openCase(i,push=true){
   splitEl.revealObserver?.disconnect();
   splitEl.classList.remove('is-ready','is-revealed');
   splitEl.classList.toggle('case-brief',rich?.split?.layout==='brief');
+  splitEl.classList.toggle('case-overview',isOverview);
   // Keep the shared results node when rebuilding the previous brief.
   const previousStats=splitEl.querySelector('.case-stats');
   if(previousStats)splitEl.after(previousStats);
@@ -944,25 +1108,46 @@ function openCase(i,push=true){
     splitEl.hidden=false;
     const s=rich.split;
     const facts=Object.fromEntries(rich.facts);
-    splitEl.innerHTML=s.layout==='brief' ? `
+    const detailsBlock=content=>`
+        <div class="brief-acc">
+          <button type="button" class="brief-acc-btn" aria-controls="case-details-panel" aria-expanded="false"><span>Детали</span><span class="brief-acc-arrow" aria-hidden="true"><svg viewBox="0 0 19.02 10.33" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M1 1l8.51 8.15L18.02 1"/></svg></span></button>
+          <div class="brief-acc-panel" id="case-details-panel" aria-hidden="true">
+            <div class="brief-acc-inner">
+              ${content}
+            </div>
+          </div>
+        </div>
+    `;
+    const detailsList=`
+      <dl>
+        <div><dt>${rich.facts[0][0]}</dt><dd>${rich.facts[0][1]}</dd></div>
+        ${facts['Студия'] ? '<div><dt>Студия</dt><dd>'+facts['Студия']+'</dd></div>' : ''}
+        ${facts['Заказчик'] ? '<div><dt>Заказчик</dt><dd>'+facts['Заказчик']+'</dd></div>' : ''}
+        <div><dt>Что я делал</dt><dd>${s.work}</dd></div>
+        ${facts['Формат'] ? '<div><dt>Формат</dt><dd>'+facts['Формат']+'</dd></div>' : ''}
+        ${facts['Год'] ? '<div><dt>Год</dt><dd>'+facts['Год']+'</dd></div>' : ''}
+      </dl>
+    `;
+    splitEl.innerHTML=s.layout==='overview' ? `
+      <div class="ov-wrap">
+        <div class="ov-grid">
+          <div class="ov-left">
+            <p class="ov-thesis">${s.thesis}</p>
+            <div class="ov-actions"></div>
+            ${detailsBlock(detailsList)}
+          </div>
+          <div class="ov-right">
+            <div class="ov-sec"><h3>Задача</h3><p>${s.task}</p></div>
+            <div class="ov-sec"><h3>${s.contributionTitle || 'Что я делал'}</h3>${(Array.isArray(s.contribution)?s.contribution:[s.contribution]).map(p=>`<p>${p}</p>`).join('')}</div>
+            ${s.outcome?`<div class="ov-sec"><h3>Результат</h3><p>${s.outcome}</p></div>`:''}
+          </div>
+        </div>
+      </div>` : s.layout==='brief' ? `
       <div class="brief-copy">
         <div class="brief-section"><h3>Задача</h3><p>${s.task}</p></div>
         <div class="brief-section"><h3>Подход</h3><p>${s.approach}</p></div>
         <div class="brief-actions"></div>
-        <div class="brief-acc">
-          <button type="button" class="brief-acc-btn" aria-expanded="false"><span>Детали</span><span class="brief-acc-arrow" aria-hidden="true"><svg viewBox="0 0 19.02 10.33" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"><path d="M1 1l8.51 8.15L18.02 1"/></svg></span></button>
-          <div class="brief-acc-panel" aria-hidden="true">
-            <div class="brief-acc-inner">
-              <dl>
-                <div><dt>${rich.facts[0][0]}</dt><dd>${rich.facts[0][1]}</dd></div>
-                ${facts['Студия'] ? '<div><dt>Студия</dt><dd>'+facts['Студия']+'</dd></div>' : ''}
-                ${facts['Заказчик'] ? '<div><dt>Заказчик</dt><dd>'+facts['Заказчик']+'</dd></div>' : ''}
-                <div><dt>Что я делал</dt><dd>${s.work}</dd></div>
-                <div><dt>${facts['Год']?'Год':'Формат'}</dt><dd>${facts['Год']||facts['Формат']}</dd></div>
-              </dl>
-            </div>
-          </div>
-        </div>
+        ${detailsBlock(detailsList)}
       </div>` : `
       <h3 class="archive-tag"><span>[</span>О ПРОЕКТЕ<span>]</span></h3>
       <div><h4>[ Задача ]</h4><p class="split-task">${s.task}</p></div>
@@ -971,7 +1156,7 @@ function openCase(i,push=true){
         <h4>[ Подход ]</h4><p>${s.approach}</p>
         <small><b>Клиент</b> ${facts['Клиент']}<br><b>Что я делал</b> ${s.work}<br>${facts['Год'] ? '<b>Год</b> '+facts['Год'] : '<b>Форматы</b> '+facts['Формат']}</small>
       </div>`;
-    if(s.layout!=='brief' && matchMedia('(orientation: landscape) and (min-width:761px) and (prefers-reduced-motion:no-preference)').matches){
+    if(s.layout!=='brief' && s.layout!=='overview' && matchMedia('(orientation: landscape) and (min-width:761px) and (prefers-reduced-motion:no-preference)').matches){
       splitEl.classList.add('is-ready');
       const observer=new IntersectionObserver(([entry])=>{
         if(entry.isIntersecting && splitEl.revealObserver===observer){
@@ -991,7 +1176,7 @@ function openCase(i,push=true){
   const storyBody=modal.querySelector('.case-story-body');
   const factsEl=modal.querySelector('.case-facts');
   const statsEl=modal.querySelector('.case-stats');
-  if(hasManifesto||!rich){
+  if(hasManifesto||isOverview||!rich){
     storyBand.hidden=true;
     storyBody.replaceChildren();
     factsEl.replaceChildren();
@@ -1012,6 +1197,7 @@ function openCase(i,push=true){
     }));
   }
   statsEl.classList.toggle('triple-result',rich?.stats?.length===3);
+  statsEl.classList.toggle('double-result',rich?.stats?.length===2);
   statsEl.classList.toggle('single-result',Boolean(rich?.split && rich.stats?.length===1));
   if(rich?.stats&&rich.stats.length){
     statsEl.hidden=false;
@@ -1063,10 +1249,17 @@ function openCase(i,push=true){
   }
 
   const ctaEl=modal.querySelector('.case-cta-band .cta-solid');
-  ctaEl.textContent='Обсудить похожий проект';
+  ctaEl.textContent='Обсудить проект';
   ctaEl.href='https://t.me/vladiys13?text='+encodeURIComponent('Привет, Влад! Хочу обсудить проект в духе '+c.title+'.');
   const briefActions=splitEl.querySelector('.brief-actions');
-  ctaEl.closest('.case-cta-band').hidden=Boolean(briefActions);
+  const ovActions=splitEl.querySelector('.ov-actions');
+  ctaEl.closest('.case-cta-band').hidden=Boolean(briefActions||ovActions);
+  if(ovActions){
+    ovActions.innerHTML=`
+      <a class="ov-pill pill" href="${ctaEl.href}" target="_blank" rel="noopener">Обсудить проект</a>
+      <a class="ov-pill is-ghost pill" href="services.html">Все услуги</a>`;
+    if(window.initMenu && initMenu.settings)initMenu(initMenu.settings,ovActions);
+  }
   if(briefActions){
     const makePill=(text,href,solid,ext)=>{
       const a=document.createElement('a');
@@ -1092,8 +1285,10 @@ function openCase(i,push=true){
       makePill('Обсудить проект',ctaEl.href,false,true),
       makePill('Все услуги и форматы','services.html',true,false)
     );
-    const accBtn=splitEl.querySelector('.brief-acc-btn');
     splitEl.append(statsEl,briefActions,splitEl.querySelector('.brief-acc'));
+  }
+  if(isOverview||rich?.split?.layout==='brief'){
+    const accBtn=splitEl.querySelector('.brief-acc-btn');
     const accPanel=splitEl.querySelector('.brief-acc-panel');
     if(accBtn&&accPanel){
       accBtn.onclick=()=>{
@@ -1135,7 +1330,7 @@ function closeCase(){
   if(!modal.open)return;
   if(history.state?.fromWork)history.back();
   else{
-    history.replaceState(null,'',grid?'#grid':'#list');
+    history.replaceState(null,'','#grid');
     modal.close();
   }
 }
@@ -1247,43 +1442,9 @@ function track(){
   select(i<0?visible.at(-1):i);
 }
 
-const [asList,toggleView,asGrid]=document.querySelectorAll('.views button');
 const initialView=location.hash;
-let grid=initialView!=='#list';
-document.body.classList.toggle('grid',grid);
-function syncToggle(){
-  asList.setAttribute('aria-pressed',String(!grid));
-  asGrid.setAttribute('aria-pressed',String(grid));
-  toggleView.setAttribute('aria-checked',String(grid));
-}
-syncToggle();
-
-const viewsBar=document.querySelector('.views');
-const siteFooter=document.querySelector('.site-footer');
-if(viewsBar && siteFooter && 'IntersectionObserver' in window){
-  new IntersectionObserver(entries=>{
-    const hit=entries.some(e=>e.isIntersecting);
-    viewsBar.classList.toggle('is-docked',grid && hit);
-  },{threshold:0.05}).observe(siteFooter);
-}
-
-function setGrid(value){
-  if(grid===value){syncToggle();return;}
-  filterWorks(null);
-  grid=value;
-  document.body.classList.toggle('grid',grid);
-  if(!grid && viewsBar)viewsBar.classList.remove('is-docked');
-  if(!grid && active<0)select(0);
-  history.replaceState(null,'',location.pathname+location.search+(grid?'#grid':'#list'));
-  syncToggle();
-  window.scrollTo(0,grid?0:list.children[Math.max(active,0)].offsetTop+list.children[Math.max(active,0)].offsetHeight/2-innerHeight/2);
-  track();
-}
-asList.onclick=()=>setGrid(false);
-asGrid.onclick=()=>setGrid(true);
-toggleView.onclick=()=>setGrid(!grid);
-addEventListener('scroll',track,{passive:true});
-track();
+let grid=true;
+document.body.classList.add('grid');
 
 if(initialView==='#still4'){
   openCase(catalog.findIndex(c=>c.id==='vois'),false);
@@ -1295,8 +1456,7 @@ if(initialView==='#still4'){
   }
 }
 addEventListener('hashchange',()=>{
-  if(location.hash==='#grid'||location.hash==='#list'){
+  if(location.hash==='#grid'||location.hash===''||location.hash==='#list'){
     if(modal.open)modal.close();
-    setGrid(location.hash==='#grid');
   }
 });

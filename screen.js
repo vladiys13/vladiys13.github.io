@@ -321,7 +321,7 @@ async function playEntrance(replay = false) {
 }
 playEntrance();
 
-for (const card of $$('.role-card')) {
+for (const card of $$('.role-card, .fc-card')) {
   const video = card.querySelector('.frame video');
   if (!video) continue;
   let hovered = false;
