@@ -303,9 +303,9 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
 
 .hero .shot:nth-child(2){object-position:77% 42%}
 .hero .shot:nth-child(3){object-position:51% 30%}
-.hero .shot:nth-child(4){object-position:50% 30%;transform:none}
+.hero .shot:nth-child(4){object-position:53% center;transform:none}
 @media(min-aspect-ratio:6/5){
- .hero .shot:nth-child(4){transform:scale(1.38);transform-origin:0 40%}
+ .hero .shot:nth-child(4){transform:scale(1.24);transform-origin:0 75%}
  .hero .shot:nth-child(3){transform:scale(1.14);transform-origin:0 20%}
 }
 
