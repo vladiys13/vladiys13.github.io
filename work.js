@@ -388,8 +388,7 @@ const richCases={
         "Весь цикл от англоязычного сценария и сборки цифрового ведущего до синтеза речи и монтажа вёл один. По ходу работы напрямую связывался с британской командой Synthar, показывал черновые сборки и сразу вносил правки."
       ],
       "outcome": "От постановки задачи до готового файла прошло ровно 24 часа. Ролик крутился на стенде компании, после чего команда Synthar вживую показала технологию на сцене фестиваля."
-    },
-    "stats": [["24", "Часа от задачи до готового ролика на стенде"]]
+    }
   },
   "skyeng": {
     "layout": "cinema",
@@ -1371,8 +1370,8 @@ addEventListener('popstate',()=>{
 
 catalog.forEach((project,i)=>{
   const {title}=project;
-  const item=document.createElement('button');
-  item.type='button';
+  const item=document.createElement('a');
+  item.href='#case-'+casesData[i].id;
   item.dataset.case=casesData[i].id;
   item.textContent=title;
   const heading=document.createElement('span');
@@ -1385,7 +1384,11 @@ catalog.forEach((project,i)=>{
   caption.className='caption';
   caption.innerHTML='<span><b>'+title+'</b><em>'+project.detail+'</em></span>';
   item.replaceChildren(heading,caption);
-  item.onclick=()=>openCase(i,true);
+  item.onclick=e=>{
+    if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    openCase(i,true);
+  };
   list.append(item);
 });
 

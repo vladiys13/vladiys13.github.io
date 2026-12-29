@@ -111,20 +111,20 @@ body:has(#case-modal[open],#profile-viewer[open],#ea-theater:not([hidden])) .vie
 
 .grid main{padding:12px var(--pad) 110px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px;transition:opacity .26s cubic-bezier(.16,1,.3,1),transform .34s cubic-bezier(.16,1,.3,1)}
 .grid main.is-filtering{opacity:0;transform:translateY(8px)}
-.grid main button{position:relative;display:flex;flex-direction:column;background:transparent;border:0;padding:0;opacity:1;transform:none;text-align:left;text-transform:none;overflow:visible;pointer-events:none}
-.grid main button[data-case="vois"] .thumb>img{object-position:center 35%}
-.grid main button .thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#fff;border-radius:0;border:1px solid rgba(21,20,18,.14);overflow:hidden;pointer-events:auto;transition:border-color .22s ease}
-.grid main button:is(:hover,:focus-visible) .thumb{border-color:rgba(21,20,18,.45)}
-.grid main button .thumb>img,.grid main button .thumb>video{display:block;width:100%;height:100%;object-fit:cover;transform:translate3d(var(--px,0%),var(--py,0%),0) scale(var(--sc,1));transition:transform .55s cubic-bezier(.22,.7,.25,1),opacity .35s ease;will-change:transform}
-.grid main button .thumb>video{position:absolute;inset:0;opacity:0;pointer-events:none}
-.grid main button.is-previewing .thumb>video{opacity:1}
-@media(hover:hover){.grid main button:hover .thumb>img,.grid main button:hover .thumb>video{--sc:1.05}}
+.grid main :is(button,a){position:relative;display:flex;flex-direction:column;background:transparent;border:0;padding:0;opacity:1;transform:none;text-align:left;text-transform:none;text-decoration:none;color:inherit;overflow:visible;pointer-events:none}
+.grid main :is(button,a)[data-case="vois"] .thumb>img{object-position:center 35%}
+.grid main :is(button,a) .thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#fff;border-radius:0;border:1px solid rgba(21,20,18,.14);overflow:hidden;pointer-events:auto;transition:border-color .22s ease}
+.grid main :is(button,a):is(:hover,:focus-visible) .thumb{border-color:rgba(21,20,18,.45)}
+.grid main :is(button,a) .thumb>img,.grid main :is(button,a) .thumb>video{display:block;width:100%;height:100%;object-fit:cover;transform:translate3d(var(--px,0%),var(--py,0%),0) scale(var(--sc,1));transition:transform .55s cubic-bezier(.22,.7,.25,1),opacity .35s ease;will-change:transform}
+.grid main :is(button,a) .thumb>video{position:absolute;inset:0;opacity:0;pointer-events:none}
+.grid main :is(button,a).is-previewing .thumb>video{opacity:1}
+@media(hover:hover){.grid main :is(button,a):hover .thumb>img,.grid main :is(button,a):hover .thumb>video{--sc:1.05}}
 
-.grid main button .caption{display:block;padding:12px 0 0;transition:opacity .3s ease}
-.grid main button .caption span{display:flex;flex-direction:column;align-items:flex-start;gap:5px;letter-spacing:normal}
-.grid main button .caption b{width:fit-content;pointer-events:auto;font:900 clamp(21px,2.35vw,44px)/1.04 InterBlack,Arial,sans-serif;color:#151412;letter-spacing:-.038em;word-spacing:.04em;text-wrap:balance;transform-origin:0% 0%;transition:color .2s ease,transform .42s cubic-bezier(.16,1,.3,1)}
-.grid main button .caption em{width:fit-content;pointer-events:auto;font:500 clamp(10px,.82vw,14px)/1.3 "Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;color:#736e67;font-style:normal;transform-origin:0% 0%;transition:transform .42s cubic-bezier(.16,1,.3,1)}
-@media(hover:hover){.grid main:has(button:hover) button:not(:hover) .caption{opacity:.22}.grid main button:hover .caption b{color:#b33224;transform:scale(1.02)}.grid main button:hover .caption em{transform:scale(1.02)}}
+.grid main :is(button,a) .caption{display:block;padding:12px 0 0;transition:opacity .3s ease}
+.grid main :is(button,a) .caption span{display:flex;flex-direction:column;align-items:flex-start;gap:5px;letter-spacing:normal}
+.grid main :is(button,a) .caption b{width:fit-content;pointer-events:auto;font:900 clamp(21px,2.35vw,44px)/1.04 InterBlack,Arial,sans-serif;color:#151412;letter-spacing:-.038em;word-spacing:.04em;text-wrap:balance;transform-origin:0% 0%;transition:color .2s ease,transform .42s cubic-bezier(.16,1,.3,1)}
+.grid main :is(button,a) .caption em{width:fit-content;pointer-events:auto;font:500 clamp(10px,.82vw,14px)/1.3 "Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;color:#736e67;font-style:normal;transform-origin:0% 0%;transition:transform .42s cubic-bezier(.16,1,.3,1)}
+@media(hover:hover){.grid main:has(:is(button,a):hover) :is(button,a):not(:hover) .caption{opacity:.22}.grid main :is(button,a):hover .caption b{color:#b33224;transform:scale(1.02)}.grid main :is(button,a):hover .caption em{transform:scale(1.02)}}
 
 @media(max-width:860px){
 .grid main{grid-template-columns:1fr;gap:32px}
@@ -339,8 +339,8 @@ body:has(#case-modal[open],#profile-viewer[open],#ea-theater:not([hidden])) .vie
 
 @media(max-width:720px){
 .grid .work-intro{padding-top:78px}
-.grid main button .caption{padding-top:10px;grid-template-columns:16px 1fr}
-.grid main button .caption i{font-size:10px}
+.grid main :is(button,a) .caption{padding-top:10px;grid-template-columns:16px 1fr}
+.grid main :is(button,a) .caption i{font-size:10px}
 }
 .archive-view .film{inset:16% 5% 14%;max-width:900px;margin:auto}
 .archive-view .viewer-title{max-width:80%;font:600 clamp(17px,2.2vw,32px)/1.1 Arial,sans-serif;letter-spacing:-.04em}
@@ -353,7 +353,7 @@ body:has(#case-modal[open],#profile-viewer[open],#ea-theater:not([hidden])) .vie
 }
 @keyframes page-out{to{opacity:.82;transform:scale(.992)}}
 @keyframes page-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.grid main button[hidden]{display:none}
+.grid main :is(button,a)[hidden]{display:none}
 .topics{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .topics button{border:0;background:transparent;padding:10px 0;font:400 clamp(15px,1.65vw,34px)/1.1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.055em;text-transform:uppercase;color:#151412;white-space:nowrap;text-align:left;transition:color .18s;animation:karo-rise .56s cubic-bezier(.16,1,.3,1) calc(var(--ti,0) * 42ms + 180ms) both}
 .topics button:focus-visible{outline:2px solid #b33224;outline-offset:2px}
@@ -540,8 +540,8 @@ body:has(#case-modal[open],#profile-viewer[open],#ea-theater:not([hidden])) .vie
 .single-result .stat-item span{font:700 clamp(19px,2vw,36px)/1 Arial;letter-spacing:-.055em;color:#000;text-transform:none;text-wrap:balance}
 
 /* Каталог и длинные названия в кейсах */
-.grid main button .caption{width:100%;text-align:left}
-.grid main button .caption em{font:400 clamp(14px,1.12vw,20px)/1.22 "Helvetica Neue",Arial,sans-serif;color:#554f49;letter-spacing:-.02em;text-transform:none;text-wrap:pretty}
+.grid main :is(button,a) .caption{width:100%;text-align:left}
+.grid main :is(button,a) .caption em{font:400 clamp(14px,1.12vw,20px)/1.22 "Helvetica Neue",Arial,sans-serif;color:#554f49;letter-spacing:-.02em;text-transform:none;text-wrap:pretty}
 
 .case-hero #case-name{overflow-wrap:anywhere}
 .case-editorial.is-hero-minimal #case-name{max-width:100%;text-wrap:balance}
@@ -605,8 +605,8 @@ body:has(#case-modal[open],#profile-viewer[open],#ea-theater:not([hidden])) .vie
  #mx-edit figure{margin:0}
  #mx-edit figcaption{font-size:12px;gap:6px}
 }
-.grid main button .caption{width:100%;text-align:left}
-.grid main button .caption span{min-width:0;overflow-wrap:anywhere}
+.grid main :is(button,a) .caption{width:100%;text-align:left}
+.grid main :is(button,a) .caption span{min-width:0;overflow-wrap:anywhere}
 @media(max-width:600px){.work.grid main{grid-template-columns:1fr;row-gap:22px}}
 
 @media(max-width:760px){
