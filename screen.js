@@ -4,8 +4,8 @@ const root = document.documentElement;
 const header = $('header');
 const hero = $('.hero');
 const shots = $$('.shot');
-const titles = ['Берег','Skyeng','ЗаБег.РФ','Synthar'];
-const subtitles = ['Сестрорецк','Конференция','Анимация','AI-аватар'];
+const titles = ['Берег','Skyeng','One2Fan','Synthar'];
+const subtitles = ['Сестрорецк','Конференция','Блогеры','AI-аватар'];
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const settings = {
   strength: 200, approach: 170, returnTime: 240,

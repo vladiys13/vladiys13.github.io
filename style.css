@@ -307,11 +307,12 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
 .hero .shot:nth-child(4){object-position:50% 30%;transform:none}
 @media(min-aspect-ratio:6/5){
  .hero .shot:nth-child(4){transform:scale(1.38);transform-origin:0 40%}
- .hero .shot:nth-child(3){transform:scale(1.32);transform-origin:0 32%}
+ .hero .shot:nth-child(3){transform:scale(1.14);transform-origin:0 20%}
 }
 
 @media(max-aspect-ratio:4/5){
  .hero[data-frame]:not([data-frame="0"]) .title{top:auto;bottom:15%;transform:none}
- .hero .shot:nth-child(3){object-position:58% center}
+ .hero .shot:nth-child(3){object-position:54% center}
  .hero[data-frame]:not([data-frame="0"]) .grade{background:linear-gradient(#04122b44,transparent 45%,#021333b0 90%)}
 }
+@media(min-aspect-ratio:4/5){.hero[data-frame="2"] .title{width:min(36vw,68vh)}}
