@@ -17,7 +17,7 @@
  <span class="cc-cursor" aria-hidden="true">ПОСМОТРЕТЬ</span>
  <figure aria-hidden="true">
    <svg viewBox="0 0 360 270"><defs><path id="sirin-spark" fill="currentColor" stroke="none" d="M0 -23 Q2 -2 20 0 Q2 2 0 23 Q-2 2 -20 0 Q-2 -2 0 -23Z"/></defs><path d="M25 168 A158 42 -14 0 1 335 92"/><g class="orbit" style="offset-path:path('M25 168 A158 42 -14 0 1 335 92')"><use href="#sirin-spark" transform="rotate(-23)"/></g></svg>
-   <img data-src="assets/sirin-contact.webp?v=2" decoding="async" alt="">
+   <img data-src="/assets/sirin-contact.webp?v=2" decoding="async" alt="">
    <svg viewBox="0 0 360 270"><path d="M335 92 A158 42 -14 0 1 25 168"/><g class="orbit" style="offset-path:path('M335 92 A158 42 -14 0 1 25 168')"><use href="#sirin-spark" transform="rotate(-23)"/></g></svg>
  </figure>`;
  document.body.append(card);

@@ -1,7 +1,7 @@
 (()=>{
   const page=document.querySelector('#services-page');
   if(!page){
-    if(location.hash==='#services')location.replace('services.html');
+    if(location.hash==='#services')location.replace('/services.html');
     return;
   }
   const contact=page.querySelector('.svc-actions a');

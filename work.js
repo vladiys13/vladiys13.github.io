@@ -41,10 +41,10 @@ const richCases={
       outcome:'Сеть вышла на 400 млн органических просмотров в месяц. От 11% до 15,8% зрителей, перешедших по ссылкам из роликов на One2Fan, регистрировались на платформе.'
     },
     "gallery": [
-      { "type": "video", "src": "assets/o2f/o2f-v1.mp4", "label": "40,2 млн просмотров" },
-      { "type": "video", "src": "assets/o2f/o2f-v2.mp4", "label": "5,8 млн просмотров" },
-      { "type": "video", "src": "assets/o2f/o2f-v3.mp4", "label": "39,1 млн просмотров" },
-      { "type": "video", "src": "assets/o2f/o2f-v4.mp4", "label": "7,7 млн просмотров" }
+      { "type": "video", "src": "/assets/o2f/o2f-v1.mp4", "label": "40,2 млн просмотров" },
+      { "type": "video", "src": "/assets/o2f/o2f-v2.mp4", "label": "5,8 млн просмотров" },
+      { "type": "video", "src": "/assets/o2f/o2f-v3.mp4", "label": "39,1 млн просмотров" },
+      { "type": "video", "src": "/assets/o2f/o2f-v4.mp4", "label": "7,7 млн просмотров" }
     ],
     "facts": [
       ["Клиент", "One2Fan"],
@@ -60,16 +60,16 @@ const richCases={
     "archive": {
       "tag": "БЛОГЕРЫ",
       "items": [
-        { "src": "assets/o2f/o2f-1.jpg", "alt": "One2Fan — кадр 01" },
-        { "src": "assets/o2f/o2f-2.jpg", "alt": "One2Fan — кадр 02" },
-        { "src": "assets/o2f/o2f-8.jpg", "alt": "One2Fan — кадр 03" },
-        { "src": "assets/o2f/o2f-6.png", "alt": "One2Fan — кадр 04" },
-        { "src": "assets/o2f/o2f-7.png", "alt": "One2Fan — кадр 05" }
+        { "src": "/assets/o2f/o2f-1.jpg", "alt": "One2Fan — кадр 01" },
+        { "src": "/assets/o2f/o2f-2.jpg", "alt": "One2Fan — кадр 02" },
+        { "src": "/assets/o2f/o2f-8.jpg", "alt": "One2Fan — кадр 03" },
+        { "src": "/assets/o2f/o2f-6.png", "alt": "One2Fan — кадр 04" },
+        { "src": "/assets/o2f/o2f-7.png", "alt": "One2Fan — кадр 05" }
       ],
       "profiles": [
-        "assets/o2f/o2f-3.png",
-        "assets/o2f/o2f-4.png",
-        "assets/o2f/o2f-5.png"
+        "/assets/o2f/o2f-3.png",
+        "/assets/o2f/o2f-4.png",
+        "/assets/o2f/o2f-5.png"
       ]
     }
   },
@@ -278,11 +278,11 @@ const richCases={
       ["Формат", "YouTube, Shorts"]
     ],
     "gallery": [
-      {type:'video',src:'assets/videos/usmanova-1.mp4',poster:'assets/videos/usmanova-1.jpg',label:'01 · Shorts'},
-      {type:'video',src:'assets/videos/usmanova-2.mp4',poster:'assets/videos/usmanova-2.jpg',label:'02 · Shorts'},
-      {type:'video',src:'assets/videos/usmanova-3.mp4',poster:'assets/videos/usmanova-3.jpg',label:'03 · Shorts'},
-      {type:'video',src:'assets/videos/usmanova-4.mp4',poster:'assets/videos/usmanova-4.jpg',label:'04 · Shorts'},
-      {type:'video',src:'assets/videos/usmanova-5.mp4',poster:'assets/videos/usmanova-5.jpg',label:'05 · Shorts'}
+      {type:'video',src:'/assets/videos/usmanova-1.mp4',poster:'/assets/videos/usmanova-1.jpg',label:'01 · Shorts'},
+      {type:'video',src:'/assets/videos/usmanova-2.mp4',poster:'/assets/videos/usmanova-2.jpg',label:'02 · Shorts'},
+      {type:'video',src:'/assets/videos/usmanova-3.mp4',poster:'/assets/videos/usmanova-3.jpg',label:'03 · Shorts'},
+      {type:'video',src:'/assets/videos/usmanova-4.mp4',poster:'/assets/videos/usmanova-4.jpg',label:'04 · Shorts'},
+      {type:'video',src:'/assets/videos/usmanova-5.mp4',poster:'/assets/videos/usmanova-5.jpg',label:'05 · Shorts'}
     ],
     "heroMinimal": true,
     "manifesto": {
@@ -321,11 +321,11 @@ const richCases={
       ["Формат", "Shorts, Reels"]
     ],
     "gallery": [
-      {type:'video',src:'assets/videos/anar-1.mp4',poster:'assets/videos/anar-1.jpg'},
-      {type:'video',src:'assets/videos/anar-2.mp4',poster:'assets/videos/anar-2.jpg'},
-      {type:'video',src:'assets/videos/anar-3.mp4',poster:'assets/videos/anar-3.jpg'},
-      {type:'video',src:'assets/videos/anar-4.mp4',poster:'assets/videos/anar-4.jpg'},
-      {type:'video',src:'assets/videos/anar-5.mp4',poster:'assets/videos/anar-5.jpg'}
+      {type:'video',src:'/assets/videos/anar-1.mp4',poster:'/assets/videos/anar-1.jpg'},
+      {type:'video',src:'/assets/videos/anar-2.mp4',poster:'/assets/videos/anar-2.jpg'},
+      {type:'video',src:'/assets/videos/anar-3.mp4',poster:'/assets/videos/anar-3.jpg'},
+      {type:'video',src:'/assets/videos/anar-4.mp4',poster:'/assets/videos/anar-4.jpg'},
+      {type:'video',src:'/assets/videos/anar-5.mp4',poster:'/assets/videos/anar-5.jpg'}
     ],
     "heroMinimal": true,
     "manifesto": {
@@ -364,7 +364,7 @@ const richCases={
       ["Формат", "Ролик для стенда · 16:9"]
     ],
     "gallery": [
-      {type:'video',src:'assets/videos/singapore.mp4',poster:'assets/videos/singapore.jpg',label:'Singapore FinTech Festival'}
+      {type:'video',src:'/assets/videos/singapore.mp4',poster:'/assets/videos/singapore.jpg',label:'Singapore FinTech Festival'}
     ],
     "heroMinimal": true,
     "manifesto": {
@@ -404,7 +404,7 @@ const richCases={
       ["Формат", "Ролик для конференции"],
     ],
     "gallery": [
-      {type:'video',src:'assets/videos/skyeng.mp4',poster:'assets/videos/skyeng.jpg',label:'Skyeng × AI'}
+      {type:'video',src:'/assets/videos/skyeng.mp4',poster:'/assets/videos/skyeng.jpg',label:'Skyeng × AI'}
     ],
     "heroMinimal": true,
     "manifesto": {
@@ -442,7 +442,7 @@ const richCases={
       ["Формат", "AI-ролик"]
     ],
     "gallery": [
-      {type:'video',src:'assets/videos/zabeg.mp4',poster:'assets/videos/zabeg.jpg',label:'Семейный старт'}
+      {type:'video',src:'/assets/videos/zabeg.mp4',poster:'/assets/videos/zabeg.jpg',label:'Семейный старт'}
     ],
     "heroMinimal": true,
     "manifesto": {
@@ -499,24 +499,24 @@ const richCases={
       ['Формат','Короткие видео для соцсетей и пины для Pinterest']
     ],
     gallery:[
-      {type:'video',src:'assets/videos/vois-keratin.mp4',poster:'assets/videos/vois-keratin.jpg',label:'01 · Кератин'},
-      {type:'video',src:'assets/videos/vois-oil.mp4',poster:'assets/videos/vois-oil.jpg',label:'02 · Массажное масло'},
-      {type:'video',src:'assets/videos/vois-hyaluronic.mp4',poster:'assets/videos/vois-hyaluronic.jpg',label:'03 · Гиалуроновая сыворотка'},
-      {type:'video',src:'assets/videos/vois-niacinamide.mp4',poster:'assets/videos/vois-niacinamide.jpg',label:'04 · Ниацинамид'}
+      {type:'video',src:'/assets/videos/vois-keratin.mp4',poster:'/assets/videos/vois-keratin.jpg',label:'01 · Кератин'},
+      {type:'video',src:'/assets/videos/vois-oil.mp4',poster:'/assets/videos/vois-oil.jpg',label:'02 · Массажное масло'},
+      {type:'video',src:'/assets/videos/vois-hyaluronic.mp4',poster:'/assets/videos/vois-hyaluronic.jpg',label:'03 · Гиалуроновая сыворотка'},
+      {type:'video',src:'/assets/videos/vois-niacinamide.mp4',poster:'/assets/videos/vois-niacinamide.jpg',label:'04 · Ниацинамид'}
     ],
     archive:{
       tag:'PINTEREST',
       items:[
-        {src:'assets/vois/pin1.webp',alt:'VOIS Pinterest 01'},
-        {src:'assets/vois/pin2.webp',alt:'VOIS Pinterest 02'},
-        {src:'assets/vois/pin3.webp',alt:'VOIS Pinterest 03'},
-        {src:'assets/vois/pin4.png',alt:'VOIS Pinterest 04'},
-        {src:'assets/vois/pin5.png',alt:'VOIS Pinterest 05'},
-        {src:'assets/vois/pin6.png',alt:'VOIS Pinterest 06'},
-        {src:'assets/vois/pin7.png',alt:'VOIS Pinterest 07'},
-        {src:'assets/vois/pin8.png',alt:'VOIS Pinterest 08'},
-        {src:'assets/vois/pin9.png',alt:'VOIS Pinterest 09'},
-        {src:'assets/vois/pin10.png',alt:'VOIS Pinterest 10'}
+        {src:'/assets/vois/pin1.webp',alt:'VOIS Pinterest 01'},
+        {src:'/assets/vois/pin2.webp',alt:'VOIS Pinterest 02'},
+        {src:'/assets/vois/pin3.webp',alt:'VOIS Pinterest 03'},
+        {src:'/assets/vois/pin4.png',alt:'VOIS Pinterest 04'},
+        {src:'/assets/vois/pin5.png',alt:'VOIS Pinterest 05'},
+        {src:'/assets/vois/pin6.png',alt:'VOIS Pinterest 06'},
+        {src:'/assets/vois/pin7.png',alt:'VOIS Pinterest 07'},
+        {src:'/assets/vois/pin8.png',alt:'VOIS Pinterest 08'},
+        {src:'/assets/vois/pin9.png',alt:'VOIS Pinterest 09'},
+        {src:'/assets/vois/pin10.png',alt:'VOIS Pinterest 10'}
       ]
     }
   }
@@ -524,6 +524,13 @@ const richCases={
 
 let visible=catalog.map((_,i)=>i);
 const list=document.querySelector('main');
+// The published build has real project URLs. Local file previews still use hashes.
+const staticRoutes=document.documentElement.hasAttribute('data-static-routes') && location.protocol!=='file:';
+const caseURL=id=>staticRoutes && catalog.some(c=>c.id===id) ? '/work/'+id+'/' : (staticRoutes?'/work.html':'')+'#case-'+id;
+function currentCaseHash(){
+  const match=staticRoutes && location.pathname.match(/^\/work\/([^/]+)\/(?:index\.html)?$/);
+  return match && !location.hash.startsWith('#case-') ? '#case-'+match[1] : location.hash;
+}
 const modal=document.querySelector('#case-modal');
 const profileViewer=document.querySelector('#profile-viewer');
 const mixitReview=document.querySelector('.mixit-review');
@@ -927,12 +934,13 @@ function openCase(i,push=true){
   current=i;
   const c=casesData[i];
   const rich=richCases[c.id];
-  const hash='#case-'+c.id;
+  const url=caseURL(c.id);
   noteObserver.disconnect();
   mixitReview.hidden=c.id!=='mixit';
   if(!mixitReview.hidden)selectMixitTab(0);
-  if(push && location.hash!==hash)history.pushState({fromWork:true},'',hash);
-  else history.replaceState(history.state,'',hash);
+  if(push && currentCaseHash()!=='#case-'+c.id)history.pushState({fromWork:true},'',url);
+  else if(!staticRoutes || location.pathname!==url)history.replaceState(history.state,'',url);
+  if(staticRoutes)document.title=c.title+' | Владислав Иванов · VLADIYS';
 
   const editorialEl=modal.querySelector('.case-editorial');
   const heroEl=modal.querySelector('.case-hero');
@@ -998,7 +1006,7 @@ function openCase(i,push=true){
       const img=new Image();
       img.alt='';
       const sources=[
-        'assets/cases/yt-'+id+'.jpg',
+        '/assets/cases/yt-'+id+'.jpg',
         ...(id==='_XX9vMeZhKA'?['hqdefault']:['maxresdefault','sddefault','hqdefault']).map(size=>'https://i.ytimg.com/vi/'+id+'/'+size+'.jpg')
       ];
       function nextPreview(){
@@ -1256,7 +1264,7 @@ function openCase(i,push=true){
   if(ovActions){
     ovActions.innerHTML=`
       <a class="ov-pill pill" href="${ctaEl.href}" target="_blank" rel="noopener">Обсудить проект</a>
-      <a class="ov-pill is-ghost pill" href="services.html">Все услуги</a>`;
+      <a class="ov-pill is-ghost pill" href="/services.html">Все услуги</a>`;
     if(window.initMenu && initMenu.settings)initMenu(initMenu.settings,ovActions);
   }
   if(briefActions){
@@ -1282,7 +1290,7 @@ function openCase(i,push=true){
     };
     briefActions.replaceChildren(
       makePill('Обсудить проект',ctaEl.href,false,true),
-      makePill('Все услуги и форматы','services.html',true,false)
+      makePill('Все услуги и форматы','/services.html',true,false)
     );
     splitEl.append(statsEl,briefActions,splitEl.querySelector('.brief-acc'));
   }
@@ -1329,12 +1337,12 @@ function closeCase(){
   if(!modal.open)return;
   if(history.state?.fromWork)history.back();
   else{
-    history.replaceState(null,'','#grid');
+    history.replaceState(null,'',staticRoutes?'/work.html#grid':'#grid');
     modal.close();
   }
 }
 
-modal.addEventListener('close',()=>{profileViewer.close();closeTheater(true);stopModalVideos(true)});
+modal.addEventListener('close',()=>{if(staticRoutes&&!modal.open)document.title='VLADIYS · Работы';profileViewer.close();closeTheater(true);stopModalVideos(true)});
 modal.querySelector('.dismiss').onclick=closeCase;
 addEventListener('keydown',e=>{
   if(profileViewer.open)return;
@@ -1360,7 +1368,7 @@ addEventListener('keydown',e=>{
 });
 
 addEventListener('popstate',()=>{
-  const h=location.hash;
+  const h=currentCaseHash();
   if(h.startsWith('#case-')){
     const idx=casesData.findIndex(c=>'#case-'+c.id===h);
     if(idx>=0){openCase(idx,false);return}
@@ -1368,10 +1376,12 @@ addEventListener('popstate',()=>{
   if(modal.open)modal.close();
 });
 
+document.getElementById('static-case')?.remove();
+list.replaceChildren();
 catalog.forEach((project,i)=>{
   const {title}=project;
   const item=document.createElement('a');
-  item.href='#case-'+casesData[i].id;
+  item.href=caseURL(project.id);
   item.dataset.case=casesData[i].id;
   item.textContent=title;
   const heading=document.createElement('span');
@@ -1445,7 +1455,7 @@ function track(){
   select(i<0?visible.at(-1):i);
 }
 
-const initialView=location.hash;
+const initialView=currentCaseHash();
 let grid=true;
 document.body.classList.add('grid');
 
@@ -1459,7 +1469,7 @@ if(initialView==='#still4'){
   }
 }
 addEventListener('hashchange',()=>{
-  if(location.hash==='#grid'||location.hash===''||location.hash==='#list'){
+  if(['#grid','','#list'].includes(currentCaseHash())){
     if(modal.open)modal.close();
   }
 });
