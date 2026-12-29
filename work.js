@@ -927,6 +927,9 @@ function buildShotFigure(shot,sIdx,caseObj,richObj){
   return wrap;
 }
 
+// The site navigation stays accessible above the case, but the covered catalogue must not receive focus.
+const coveredCatalogue=document.querySelectorAll('body > .work-intro, body > main, body > .site-footer');
+let returnToCard;
 function openCase(i,push=true){
   profileViewer.close();
   closeTheater(true);
@@ -1326,8 +1329,13 @@ function openCase(i,push=true){
 
   renderAlsoLike(i);
 
-  if(!modal.open)modal.show();
-  if(document.activeElement===modal.querySelector('.dismiss'))document.activeElement.blur();
+  if(!modal.open){
+    returnToCard=list.children[i];
+    modal.show();
+    coveredCatalogue.forEach(el=>{el.inert=true});
+  }
+  titleEl.tabIndex=-1;
+  titleEl.focus({preventScroll:true});
   modal.scrollTo({top:0,behavior:'instant'});
 }
 
@@ -1338,11 +1346,25 @@ function closeCase(){
   if(history.state?.fromWork)history.back();
   else{
     history.replaceState(null,'',staticRoutes?'/work.html#grid':'#grid');
-    modal.close();
+    dismissCase();
   }
 }
 
-modal.addEventListener('close',()=>{if(staticRoutes&&!modal.open)document.title='VLADIYS · Работы';profileViewer.close();closeTheater(true);stopModalVideos(true)});
+function dismissCase(){
+  modal.close();
+  restoreCatalogue();
+}
+modal.addEventListener('close',restoreCatalogue);
+function restoreCatalogue(){
+  if(modal.open || !coveredCatalogue[0].inert)return;
+  if(staticRoutes)document.title='VLADIYS · Работы';
+  coveredCatalogue.forEach(el=>{el.inert=false});
+  profileViewer.close();
+  closeTheater(true);
+  stopModalVideos(true);
+  returnToCard?.focus({preventScroll:true});
+  returnToCard=null;
+}
 modal.querySelector('.dismiss').onclick=closeCase;
 addEventListener('keydown',e=>{
   if(profileViewer.open)return;
@@ -1373,7 +1395,7 @@ addEventListener('popstate',()=>{
     const idx=casesData.findIndex(c=>'#case-'+c.id===h);
     if(idx>=0){openCase(idx,false);return}
   }
-  if(modal.open)modal.close();
+  if(modal.open)dismissCase();
 });
 
 document.getElementById('static-case')?.remove();
@@ -1470,6 +1492,6 @@ if(initialView==='#still4'){
 }
 addEventListener('hashchange',()=>{
   if(['#grid','','#list'].includes(currentCaseHash())){
-    if(modal.open)modal.close();
+    if(modal.open)dismissCase();
   }
 });
