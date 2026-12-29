@@ -148,7 +148,7 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
  .shot:nth-child(2){object-position:53% center}
  .shot:nth-child(3){object-position:46% center}
  
- .hero .title,.hero[data-frame] .title{width:min(78vw,39svh);top:13.5%;transform:none}
+ .hero .title{width:min(78vw,39svh);top:13.5%;transform:none}
  .title p{font-size:clamp(16px,4.45vw,24px);margin-top:1.4vw}
 
  .hero[data-frame] .grade{background:linear-gradient(180deg,#0015338a,transparent 45%,transparent 76%,#03102697),rgb(4 20 39 / var(--shade))}
@@ -169,7 +169,6 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
  .round{width:34px;height:34px}
  .title{width:min(41vw,84vh)}
  .title p{font-size:16px}
- .hero[data-frame="1"] .title{width:min(36vw,68vh);top:37%}
 }
 @media(prefers-reduced-motion:reduce){
  :root{scroll-behavior:auto}
@@ -311,8 +310,7 @@ h2{font-size:clamp(38px,4vw,60px);letter-spacing:-.07em}
 }
 
 @media(max-aspect-ratio:4/5){
- .hero[data-frame]:not([data-frame="0"]) .title{top:auto;bottom:15%;transform:none}
+ .hero .title{top:auto;bottom:15%;transform:none}
  .hero .shot:nth-child(3){object-position:54% center}
  .hero[data-frame]:not([data-frame="0"]) .grade{background:linear-gradient(#04122b44,transparent 45%,#021333b0 90%)}
 }
-@media(min-aspect-ratio:4/5){.hero[data-frame="2"] .title{width:min(36vw,68vh)}}
