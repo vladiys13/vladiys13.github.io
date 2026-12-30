@@ -16,8 +16,9 @@
 <meta property="og:image:alt" content="VLADIYS · Владислав Иванов, креативный продюсер">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/v.webp">
+<link rel="preload" as="image" href="assets/wings.webp" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero/coast.jpg">
-<link rel="stylesheet" href="style.css?v=fix35">
+<link rel="stylesheet" href="style.css?v=fix38">
 <link rel="stylesheet" href="menu.css?v=fix24">
 <link rel="stylesheet" href="note.css?v=fix6">
 <link rel="stylesheet" href="contact-card.css?v=folio22">
@@ -26,13 +27,12 @@ if(location.protocol!=='file:' && location.pathname.endsWith('/index.html')){
   history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash);
 }
 if(!location.hash || location.hash==='#top'){
-  document.documentElement.classList.add('intro','waiting');
-  setTimeout(()=>document.documentElement.classList.remove('waiting'),450);
+  document.documentElement.classList.add('intro');
 }
 </script>
 <script src="cases.js?v=copy37" defer></script>
 <script src="menu.js?v=fix4" defer></script>
-<script src="screen.js?v=fix22" defer></script>
+<script src="screen.js?v=fix24" defer></script>
 <script src="note.js?v=fix4" defer></script>
 <script src="contact-card.js?v=folio20" defer></script>
 <script src="project.js?v=fix10" defer></script>

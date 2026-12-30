@@ -166,6 +166,7 @@ function renderEffect(t) {
   css('light', Math.round(150 * t - 25) + '%');
 }
 
+const finaleTitle = document.getElementById('finale-title');
 function onScroll() {
   const y = window.scrollY;
   const h = hero.offsetHeight || 1;
@@ -175,7 +176,14 @@ function onScroll() {
   css('life', Math.max(0, 1 - progress * 1.45));
   const transport = $('.transport');
   if (transport) transport.inert = progress > .64;
-  if (header) header.classList.toggle('on-light', y > h * .85);
+  if (header) {
+    header.classList.toggle('on-light', y > h * .85);
+    if (finaleTitle) {
+      const height = header.offsetHeight;
+      const offset = Math.max(-height, Math.min(0, finaleTitle.getBoundingClientRect().top - height - 32));
+      header.style.setProperty('--finale-offset', offset+'px');
+    }
+  }
   playback();
 }
 addEventListener('scroll', onScroll, { passive: true });
@@ -183,7 +191,7 @@ addEventListener('resize', onScroll, { passive: true });
 
 $('.stamp').onclick = () => {
   show(0);
-  if (window.scrollY < 10) playEntrance(true);
+  if (window.scrollY < 10) playEntrance();
 };
 
 document.onkeydown = e => {
@@ -304,22 +312,11 @@ if (finale && finCard && finImg) {
 show(0);
 onScroll();
 
-async function playEntrance(replay = false) {
-  if (!replay && !root.classList.contains('waiting')) return;
-  if (replay) {
-    root.classList.remove('intro');
-    void root.offsetWidth;
-    root.classList.remove('waiting');
-    root.classList.add('intro');
-    return;
-  }
-  await Promise.race([
-    Promise.allSettled([$('h1 img:not([hidden])').decode()]),
-    new Promise(resolve => setTimeout(resolve, 450))
-  ]);
-  root.classList.remove('waiting');
+function playEntrance(){
+  root.classList.remove('intro');
+  void root.offsetWidth;
+  root.classList.add('intro');
 }
-playEntrance();
 
 for (const card of $$('.role-card, .fc-card')) {
   const video = card.querySelector('.frame video');
