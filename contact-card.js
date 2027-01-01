@@ -8,7 +8,6 @@
  <div class="cc-head">
    <span class="cc-close-zone"><button class="cc-close" type="button" aria-label="Закрыть контакты">Закрыть</button></span>
  </div>
- <p class="cc-prompt">Что хотите снять, для кого и к какому сроку? Если пока есть только идея, расскажите о ней в Telegram.</p>
  <div class="cc-links">
    <a href="https://t.me/vladiys13" target="_blank" rel="noopener" data-pill="НАПИСАТЬ">ТГ: @vladiys13</a>
    <a href="mailto:${EMAIL}" data-copy="${EMAIL}" data-pill="КОПИРОВАТЬ">${EMAIL}</a>

@@ -239,5 +239,3 @@ header button.brief{appearance:none;cursor:pointer}
   #contact-card[open] figure,
   #contact-card .orbit{animation:none!important}
 }
-
-#contact-card .cc-prompt{margin:8px auto 14px;max-width:35ch;padding:0 20px;font:400 clamp(13.5px,1.05vw,15.5px)/1.26 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.035em;text-wrap:pretty;color:rgba(21,20,18,.74)}
