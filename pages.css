@@ -649,3 +649,6 @@ body:has(#case-modal[open],#profile-viewer[open],#ea-theater:not([hidden])) .vie
   .ov-left .brief-acc{margin-top:22px}
   .ov-actions{margin-top:24px}
 }
+
+/* Programmatic focus on the case heading, not an interactive control. */
+#case-modal #case-name[tabindex="-1"]:focus{outline:none}
